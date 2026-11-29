@@ -12,10 +12,10 @@ const products = [
   ["Custom Socks","Accessories / custom","/images/products/custom-socks-hq.jpg","Branded socks with custom colours and artwork for events and teams."],
   ["Custom Caps","Accessories / embroidery","/images/products/custom-caps-hq.jpg","Custom caps finished with embroidered or branded artwork."],
   ["Custom Umbrellas","Accessories / branding","/images/products/custom-umbrellas-hq.jpg","Branded umbrellas for promotions, events and corporate visibility."],
-  ["DTF Stickers","Print service / DTF","/images/products/dtf-generated-120.png","Direct-to-film transfers prepared for custom garment application."],
-  ["School Tie","Uniform / custom","/images/products/school-tie-v3.png","Custom school ties for uniforms, houses and institutional identity."],
-  ["Sublimation Print","Print service","/images/products/sublimation-generated-120.png","Sublimation printing only, or printing with heat-press application."],
-  ["Print + Heat Press","Print service / heat press","/images/products/print-heatpress-v3.png","Artwork printed and heat-pressed onto the selected garment or material."]
+  ["DTF Stickers","Print service / DTF","/images/products/dtf-final.jpg","Direct-to-film transfers prepared for custom garment application."],
+  ["School Tie","Uniform / custom","/images/products/school-tie-final.jpg","Custom school ties for uniforms, houses and institutional identity."],
+  ["Sublimation Print","Print service","/images/products/sublimation-final.jpg","Sublimation printing only, or printing with heat-press application."],
+  ["Print + Heat Press","Print service / heat press","/images/products/heatpress-final.jpg","Artwork printed and heat-pressed onto the selected garment or material."]
 ] as const;
 
 export default function ProductsPage() {
