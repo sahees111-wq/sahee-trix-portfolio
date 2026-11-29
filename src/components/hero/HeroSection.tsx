@@ -90,7 +90,6 @@ export function HeroSection() {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="inline-flex max-w-full flex-wrap items-center justify-center gap-2 sm:gap-3 px-3 sm:px-4 py-2 rounded-full border border-red-500/40 bg-red-950/40 backdrop-blur-md self-start shadow-[0_0_20px_rgba(229,9,20,0.25)]"
           >
-            {
             <img
               src="/images/saheetrix-logo.svg"
               alt="SAHEETRIX logo"
