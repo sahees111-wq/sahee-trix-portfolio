@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="SAHEETRIX logo">
+<defs><filter id="g"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<path d="M22 20 128 72 234 20 176 128 234 236 128 184 22 236 80 128Z" fill="#f7f7f7" stroke="#ff1a26" stroke-width="4" filter="url(#g)"/>
+<path d="M128 72v112l-30-30V102z" fill="#111" stroke="#ff1a26" stroke-width="5"/>
+<path d="m128 102 42 48-20 22-22-25z" fill="#ff1a26"/>
+<path d="m80 128 48 56-22-22z" fill="#990000"/>
+</svg>
