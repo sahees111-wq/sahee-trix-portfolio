@@ -91,7 +91,7 @@ export function HeroSection() {
             className="inline-flex max-w-full flex-wrap items-center justify-center gap-2 sm:gap-3 px-3 sm:px-4 py-2 rounded-full border border-red-500/40 bg-red-950/40 backdrop-blur-md self-start shadow-[0_0_20px_rgba(229,9,20,0.25)]"
           >
             <img
-              src="/images/saheetrix-logo-exact.png"
+              src="/images/saheetrix-logo-final.png"
               alt="SAHEETRIX logo"
               width={20}
               height={20}
@@ -190,13 +190,13 @@ export function HeroSection() {
           >
             <a
               href="/products"
-              className="saheetrix-products-cta group inline-flex items-center gap-2.5 px-7 sm:px-8 py-3.5 rounded-full bg-gradient-to-r from-[#ff1a26] via-[#e50914] to-[#990000] text-white font-mono font-bold text-xs uppercase tracking-wider shadow-[0_0_26px_rgba(255,26,38,0.6)] transition-all duration-300 hover:shadow-[0_0_48px_rgba(255,26,38,0.95)] hover:scale-105 active:scale-95"
+              className="saheetrix-products-cta group inline-flex w-[220px] justify-center items-center gap-2.5 px-6 py-4 rounded-full bg-gradient-to-r from-[#ff1a26] via-[#e50914] to-[#990000] text-white font-mono font-bold text-xs uppercase tracking-wider shadow-[0_0_26px_rgba(255,26,38,0.6)] transition-all duration-300 hover:shadow-[0_0_48px_rgba(255,26,38,0.95)] hover:scale-105 active:scale-95"
             >
               PRODUCTS <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
             </a>
 
             <Magnetic strength={0.16}>
-              <a href="/play" aria-label="Open the SAHEETRIX Play With Me games portal" className="group inline-flex items-center gap-2 px-5 sm:px-6 py-3.5 rounded-full border border-red-500/50 bg-red-950/35 text-red-100 font-mono font-bold text-xs uppercase tracking-wider hover:bg-red-600 hover:border-red-400 hover:text-white backdrop-blur-md shadow-[0_0_22px_rgba(229,9,20,0.16)] transition-all duration-300 hover:scale-105 active:scale-95">
+              <a href="/play" aria-label="Open the SAHEETRIX Play With Me games portal" className="group inline-flex w-[220px] justify-center items-center gap-2 px-6 py-4 rounded-full border border-red-500/50 bg-red-950/35 text-red-100 font-mono font-bold text-xs uppercase tracking-wider hover:bg-red-600 hover:border-red-400 hover:text-white backdrop-blur-md shadow-[0_0_22px_rgba(229,9,20,0.16)] transition-all duration-300 hover:scale-105 active:scale-95">
                 <Gamepad2 className="w-4 h-4 text-red-300 group-hover:text-white"/><span>PLAY WITH ME</span><ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-1"/>
               </a>
             </Magnetic>
