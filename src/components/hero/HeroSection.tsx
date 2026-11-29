@@ -198,6 +198,13 @@ export function HeroSection() {
             </a>
             </Magnetic>
 
+            <a
+              href="/products"
+              className="inline-flex items-center gap-2.5 px-6 sm:px-7 py-3.5 rounded-full border border-red-500/50 bg-red-950/35 text-white font-mono font-bold text-xs uppercase tracking-wider hover:bg-red-600 hover:border-red-400 backdrop-blur-md transition-all duration-300 hover:scale-105 active:scale-95"
+            >
+              PRODUCTS <ArrowRight className="w-4 h-4" />
+            </a>
+
             <Magnetic strength={0.2}>
             <a
               href="https://wa.me/94754739447?text=Hi%20Sahee%2C%20I%20would%20like%20to%20hire%20your%20custom%20clothing%20/%20graphic%20design%20services."
