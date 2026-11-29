@@ -108,7 +108,7 @@ export function Navbar() {
           className={`w-full max-w-7xl flex items-center justify-between transition-all duration-500 ${
             scrolled
               ? "px-6 py-3 rounded-full bg-[#101014]/90 backdrop-blur-xl border border-white/10 shadow-[0_10px_30px_rgba(0,0,0,0.6)]"
-              : "bg-transparent"
+              : "bg-[#101014]/95 sm:bg-transparent"
           }`}
         >
           {/* Left: Star Geometric Logo + Brand Logo */}
