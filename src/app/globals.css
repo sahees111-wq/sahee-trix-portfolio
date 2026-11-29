@@ -951,3 +951,103 @@ body {
 @media (max-width: 767px) {
   .product-card-image { transform: none; filter: contrast(1.04) saturate(1.04); }
 }
+
+
+/* Cross-device and cross-browser compatibility layer. */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  -webkit-overflow-scrolling: touch;
+}
+
+body {
+  min-height: 100vh;
+  min-height: 100svh;
+  min-height: 100dvh;
+}
+
+main,
+section,
+header,
+footer,
+nav,
+article,
+aside,
+div {
+  min-width: 0;
+}
+
+img,
+svg,
+video,
+canvas {
+  display: block;
+  max-width: 100%;
+}
+
+img {
+  height: auto;
+}
+
+a,
+button,
+input,
+textarea,
+select {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button,
+a {
+  touch-action: manipulation;
+}
+
+h1,
+h2,
+h3,
+h4,
+p,
+span {
+  overflow-wrap: break-word;
+}
+
+@supports not ((backdrop-filter: blur(1px))) {
+  .backdrop-blur-sm,
+  .backdrop-blur-md,
+  .backdrop-blur-xl,
+  .backdrop-blur-2xl,
+  .glass-panel,
+  .glass-panel-red {
+    background-color: rgba(10, 10, 14, 0.96) !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .hero-safe-screen {
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100svh;
+    min-height: 100dvh;
+    padding-left: max(1rem, env(safe-area-inset-left));
+    padding-right: max(1rem, env(safe-area-inset-right));
+  }
+
+  .hero-portrait-tilt {
+    transform: none !important;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1180px) {
+  .hero-safe-screen {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
