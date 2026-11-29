@@ -112,7 +112,6 @@ export function Navbar() {
         >
           {/* Left: Star Geometric Logo + Brand Logo */}
           <a href="#" onClick={handleLogoClick} aria-label="SAHEETRIX home and secret animation" className="flex items-center gap-3 group">
-            {
             <img
               src="/images/saheetrix-logo.svg"
               alt="SAHEETRIX logo"
