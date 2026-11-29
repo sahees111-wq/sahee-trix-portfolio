@@ -525,7 +525,7 @@
   .marquee-track,
   .marquee-track-forward,
   .ai-model-marquee-track {
-    animation-duration: 16s !important;
+    animation-duration: 96s !important;
     animation-iteration-count: infinite !important;
     animation-timing-function: linear !important;
     animation-play-state: running !important;
@@ -1052,5 +1052,25 @@ span {
   .hero-safe-screen {
     padding-left: 2rem;
     padding-right: 2rem;
+  }
+}
+
+
+@media (max-width: 767px) {
+  /* The AI rail has many more cards than the six-card capabilities rail.
+     Match physical pixel speed, not just the animation duration. */
+  #capabilities,
+  .ai-specialist-section {
+    text-align: center;
+  }
+
+  .ai-specialist-section > .mx-auto {
+    align-items: center;
+    text-align: center;
+  }
+
+  .ai-specialist-section > .mx-auto .max-w-3xl,
+  .ai-specialist-section > .mx-auto .max-w-2xl {
+    max-width: 100%;
   }
 }
