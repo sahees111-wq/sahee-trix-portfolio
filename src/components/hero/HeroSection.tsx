@@ -82,13 +82,13 @@ export function HeroSection() {
 
       <div className="relative z-10 w-full max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center min-h-[calc(100vh-140px)]">
         {/* LEFT COLUMN: Clean Full Name & Editorial Typography (No Overlap) */}
-        <div className="lg:col-span-7 xl:col-span-7 flex flex-col justify-center text-left space-y-6 sm:space-y-7 z-10 pr-0 lg:pr-4">
+        <div className="lg:col-span-7 xl:col-span-7 flex flex-col items-center lg:items-start justify-center text-center lg:text-left space-y-6 sm:space-y-7 z-10 pr-0 lg:pr-4">
           {/* Top Brand Pill with Star Icon */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.2 }}
-            className="inline-flex max-w-full flex-wrap items-center justify-center gap-2 sm:gap-3 px-3 sm:px-4 py-2 rounded-full border border-red-500/40 bg-red-950/40 backdrop-blur-md self-start shadow-[0_0_20px_rgba(229,9,20,0.25)]"
+            className="inline-flex max-w-full flex-wrap items-center justify-center gap-2 sm:gap-3 px-3 sm:px-4 py-2 rounded-full border border-red-500/40 bg-red-950/40 backdrop-blur-md self-center lg:self-start shadow-[0_0_20px_rgba(229,9,20,0.25)]"
           >
             <img
               src="/images/saheetrix-logo-final.png"
@@ -144,7 +144,7 @@ export function HeroSection() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.6, delay: 0.5 }}
-            className="flex items-center gap-3"
+            className="flex items-center justify-center gap-3"
           >
             <div className="h-9 sm:h-10 px-4 sm:px-5 rounded-xl bg-red-950/60 border border-red-500/50 flex items-center shadow-[0_0_20px_rgba(229,9,20,0.3)] backdrop-blur-md">
               <motion.span
@@ -168,7 +168,7 @@ export function HeroSection() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.6 }}
-            className="border-l-4 border-red-500 pl-4 sm:pl-5 py-1 bg-gradient-to-r from-red-950/20 to-transparent rounded-r-2xl"
+            className="border-l-0 lg:border-l-4 border-t-4 lg:border-t-0 border-red-500 px-2 lg:pl-5 py-2 lg:py-1 bg-gradient-to-r from-red-950/20 to-transparent rounded-b-2xl lg:rounded-r-2xl"
           >
             <p className="font-display font-extrabold text-lg sm:text-xl lg:text-2xl text-white tracking-tight leading-snug">
               CREATIVE <span className="text-red-500">DESIGN &amp; DEVELOPMENT</span> FOR{" "}
@@ -186,17 +186,17 @@ export function HeroSection() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.7 }}
-            className="flex flex-wrap items-center gap-3 sm:gap-4 pt-1"
+            className="flex w-full flex-wrap items-center justify-center gap-3 sm:gap-4 pt-1"
           >
             <a
               href="/products"
-              className="saheetrix-products-cta group inline-flex w-[220px] justify-center items-center gap-2.5 px-6 py-4 rounded-full bg-gradient-to-r from-[#ff1a26] via-[#e50914] to-[#990000] text-white font-mono font-bold text-xs uppercase tracking-wider shadow-[0_0_26px_rgba(255,26,38,0.6)] transition-all duration-300 hover:shadow-[0_0_48px_rgba(255,26,38,0.95)] hover:scale-105 active:scale-95"
+              className="saheetrix-products-cta group inline-flex w-full max-w-[360px] sm:w-[220px] justify-center items-center gap-2.5 px-6 py-4 rounded-full bg-gradient-to-r from-[#ff1a26] via-[#e50914] to-[#990000] text-white font-mono font-bold text-xs uppercase tracking-wider shadow-[0_0_26px_rgba(255,26,38,0.6)] transition-all duration-300 hover:shadow-[0_0_48px_rgba(255,26,38,0.95)] hover:scale-105 active:scale-95"
             >
               PRODUCTS <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
             </a>
 
-            <Magnetic strength={0.16}>
-              <a href="/play" aria-label="Open the SAHEETRIX Play With Me games portal" className="group inline-flex w-[220px] justify-center items-center gap-2 px-6 py-4 rounded-full border border-red-500/50 bg-red-950/35 text-red-100 font-mono font-bold text-xs uppercase tracking-wider hover:bg-red-600 hover:border-red-400 hover:text-white backdrop-blur-md shadow-[0_0_22px_rgba(229,9,20,0.16)] transition-all duration-300 hover:scale-105 active:scale-95">
+            <Magnetic strength={0.16} className="w-full max-w-[360px] sm:w-auto">
+              <a href="/play" aria-label="Open the SAHEETRIX Play With Me games portal" className="group inline-flex w-full max-w-[360px] sm:w-[220px] justify-center items-center gap-2 px-6 py-4 rounded-full border border-red-500/50 bg-red-950/35 text-red-100 font-mono font-bold text-xs uppercase tracking-wider hover:bg-red-600 hover:border-red-400 hover:text-white backdrop-blur-md shadow-[0_0_22px_rgba(229,9,20,0.16)] transition-all duration-300 hover:scale-105 active:scale-95">
                 <Gamepad2 className="w-4 h-4 text-red-300 group-hover:text-white"/><span>PLAY WITH ME</span><ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-1"/>
               </a>
             </Magnetic>
@@ -209,7 +209,7 @@ export function HeroSection() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.7, delay: 0.8 }}
-            className="flex items-center gap-5 pt-1 text-[11px] font-mono text-zinc-300"
+            className="flex flex-wrap items-center justify-center lg:justify-start gap-5 pt-1 text-[11px] font-mono text-zinc-300"
           >
             <div className="flex items-center gap-1.5">
               <Shirt className="w-3.5 h-3.5 text-red-500" />
@@ -240,7 +240,7 @@ export function HeroSection() {
               transformPerspective: 1000,
               transformStyle: "preserve-3d",
             }}
-            className="hero-portrait-tilt saheetrix-animated-frame saheetrix-fast-pulse fx-neon-border relative w-full max-w-[340px] sm:max-w-[380px] lg:max-w-[360px] xl:max-w-[390px] rounded-3xl p-1.5 bg-gradient-to-b from-red-500 via-red-900 to-red-950 shadow-[0_0_50px_rgba(229,9,20,0.45)] backdrop-blur-xl group ml-auto flex flex-col"
+            className="hero-portrait-tilt saheetrix-animated-frame saheetrix-fast-pulse fx-neon-border relative mx-auto lg:ml-auto w-full max-w-[340px] sm:max-w-[380px] lg:max-w-[360px] xl:max-w-[390px] rounded-3xl p-1.5 bg-gradient-to-b from-red-500 via-red-900 to-red-950 shadow-[0_0_50px_rgba(229,9,20,0.45)] backdrop-blur-xl group ml-auto flex flex-col"
           >
             {/* Glowing Red Backdrop */}
             <div className="absolute -inset-2 rounded-3xl bg-gradient-to-tr from-red-600/60 via-rose-600/40 to-red-900/50 blur-2xl opacity-80 group-hover:opacity-100 transition-opacity duration-700 pointer-events-none" />
@@ -264,7 +264,7 @@ export function HeroSection() {
                   loading="eager"
                   fetchPriority="high"
                   decoding="async"
-                  className="w-full h-full object-cover object-center filter contrast-105 brightness-100 group-hover:scale-105 transition-transform duration-700"
+                  className="w-full h-full object-cover object-[50%_50%] filter contrast-105 brightness-100 group-hover:scale-105 transition-transform duration-700"
                 />
                 {/* Subtle rim shadow along bottom edge only */}
                 <div className="absolute inset-x-0 bottom-0 h-10 bg-gradient-to-t from-[#060608] to-transparent pointer-events-none" />
