@@ -22,6 +22,7 @@ export function Navbar() {
       const probeLine = window.innerHeight * 0.34;
       const currentLink = [...siteConfig.navLinks]
         .filter((link) => {
+          if (!link.href.startsWith("#")) return false;
           const section = document.querySelector(link.href);
           return section && section.getBoundingClientRect().top <= probeLine;
         })
