@@ -108,11 +108,11 @@ export function HeroSection() {
               initial={{ opacity: 0, x: -20 }}
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.6, delay: 0.3 }}
-              className="font-mono text-xs sm:text-sm uppercase tracking-[0.3em] text-red-500 font-extrabold flex items-center gap-2"
+              className="w-full font-mono text-xs sm:text-sm uppercase tracking-[0.3em] text-red-500 font-extrabold flex items-center justify-center lg:justify-start gap-2"
             >
+              <span className="h-[2px] w-8 sm:w-10 bg-red-500" />
               <span>AKA SAHEETRIX</span>
-              <span className="h-[2px] w-10 bg-red-500" />
-              <span className="text-[10px] text-zinc-400 font-normal hidden sm:inline">DESIGN & DEVELOPMENT</span>
+              <span className="h-[2px] w-8 sm:w-10 bg-red-500" />
             </motion.p>
 
             <motion.h1
