@@ -14,7 +14,7 @@ const products = [
   ["Custom Umbrellas","Accessories / branding","/images/products/custom-umbrellas-hq.jpg","Branded umbrellas for promotions, events and corporate visibility."],
   ["DTF Stickers","Print service / DTF","/images/products/dtf-new.png","Direct-to-film transfers prepared for custom garment application."],
   ["School Tie","Uniform / custom","/images/products/tie-hq-transparent.png","Custom school ties for uniforms, houses and institutional identity."],
-  ["Sublimation Print","Print service","/images/products/sublimation-hq-transparent.png","Sublimation printing only, or printing with heat-press application."],
+  ["Sublimation Print","Print service","/images/products/sublimation-new.jpg","Sublimation printing only, or printing with heat-press application."],
   ["Print + Heat Press","Print service / heat press","/images/products/heatpress-hq-transparent.png","Artwork printed and heat-pressed onto the selected garment or material."],
   ["Embroidery Logo","Branding / embroidery","/images/products/embroidery-logo.png","Custom embroidered logos and patches for apparel, uniforms and branded garments."],
   ["Flag Print","Display / custom print","/images/products/flag-print.png","Custom printed flags for events, teams, promotions and brand visibility."],
