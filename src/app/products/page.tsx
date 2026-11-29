@@ -5,11 +5,11 @@ import { ArrowUpRight, MessageCircle, Mail } from "lucide-react";
 
 const products = [
   { name: "Sublimation Wear", category: "Teamwear / custom print", image: "/images/products/sublimation-wear-cutout.png", description: "All-over custom printed teamwear for bold, full-surface designs." },
-  { name: "Embroidered Apparel", category: "Apparel / embroidery", image: "/images/products/embroidered-apparel-cutout.png", description: "Clean embroidered branding for polos, uniforms and everyday apparel." },
-  { name: "Dry-Fit Jackets", category: "Outerwear / teamwear", image: "/images/products/dry-fit-jackets-cutout.png", description: "Lightweight custom outerwear with athletic styling and branded panels." },
-  { name: "Official / Corporate Wear", category: "Workwear / branding", image: "/images/products/official-corporate-wear-cutout.png", description: "Professional shirts and coordinated workwear for teams and organisations." },
+  { name: "Embroidered Apparel", category: "Apparel / embroidery", image: "/images/products/embroidered-apparel-cutout-v2.png", description: "Clean embroidered branding for polos, uniforms and everyday apparel." },
+  { name: "Dry-Fit Jackets", category: "Outerwear / teamwear", image: "/images/products/dry-fit-jackets-cutout-v2.png", description: "Lightweight custom outerwear with athletic styling and branded panels." },
+  { name: "Official / Corporate Wear", category: "Workwear / branding", image: "/images/products/official-corporate-wear-cutout-v2.png", description: "Professional shirts and coordinated workwear for teams and organisations." },
   { name: "Sportswear", category: "Performance / custom", image: "/images/products/sportswear-cutout.png", description: "Custom sports kits designed for teams, clubs and active communities." },
-  { name: "Custom Socks", category: "Accessories / custom", image: "/images/products/custom-socks-cutout.png", description: "Branded socks with custom colours and artwork for events and teams." },
+  { name: "Custom Socks", category: "Accessories / custom", image: "/images/products/custom-socks-cutout-v2.png", description: "Branded socks with custom colours and artwork for events and teams." },
   { name: "Custom Caps", category: "Accessories / embroidery", image: "/images/products/custom-caps-cutout.png", description: "Custom caps finished with embroidered or branded artwork." },
   { name: "Custom Umbrellas", category: "Accessories / branding", image: "/images/products/custom-umbrellas-cutout.png", description: "Branded umbrellas for promotions, events and corporate visibility." },
   { name: "DTF Stickers", category: "Print service / DTF", image: "/images/products/dtf-stickers-cutout.png", description: "Direct-to-film transfers prepared for custom garment application." },
