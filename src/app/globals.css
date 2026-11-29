@@ -939,3 +939,15 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .saheetrix-products-cta { animation: none; }
 }
+
+
+/* Keep catalogue product assets crisp on touch devices; avoid mobile hover scaling blur. */
+.product-card-image {
+  image-rendering: auto;
+  backface-visibility: hidden;
+  transform: translateZ(0);
+  filter: contrast(1.04) saturate(1.04);
+}
+@media (max-width: 767px) {
+  .product-card-image { transform: none; filter: contrast(1.04) saturate(1.04); }
+}
