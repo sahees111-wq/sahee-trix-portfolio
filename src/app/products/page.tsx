@@ -4,18 +4,18 @@ import Link from "next/link";
 import { ArrowUpRight, MessageCircle, Mail } from "lucide-react";
 
 const products = [
-  { name: "Sublimation Wear", category: "Teamwear / custom print", image: "/images/products/sublimation-wear-cutout.png", description: "All-over custom printed teamwear for bold, full-surface designs." },
-  { name: "Embroidered Apparel", category: "Apparel / embroidery", image: "/images/products/embroidered-apparel-cutout-v2.png", description: "Clean embroidered branding for polos, uniforms and everyday apparel." },
-  { name: "Dry-Fit Jackets", category: "Outerwear / teamwear", image: "/images/products/dry-fit-jackets-cutout-v2.png", description: "Lightweight custom outerwear with athletic styling and branded panels." },
-  { name: "Official / Corporate Wear", category: "Workwear / branding", image: "/images/products/official-corporate-wear-cutout-v2.png", description: "Professional shirts and coordinated workwear for teams and organisations." },
-  { name: "Sportswear", category: "Performance / custom", image: "/images/products/sportswear-cutout.png", description: "Custom sports kits designed for teams, clubs and active communities." },
-  { name: "Custom Socks", category: "Accessories / custom", image: "/images/products/custom-socks-cutout-v2.png", description: "Branded socks with custom colours and artwork for events and teams." },
-  { name: "Custom Caps", category: "Accessories / embroidery", image: "/images/products/custom-caps-cutout.png", description: "Custom caps finished with embroidered or branded artwork." },
-  { name: "Custom Umbrellas", category: "Accessories / branding", image: "/images/products/custom-umbrellas-cutout.png", description: "Branded umbrellas for promotions, events and corporate visibility." },
-  { name: "DTF Stickers", category: "Print service / DTF", image: "/images/products/dtf-stickers-cutout.png", description: "Direct-to-film transfers prepared for custom garment application." },
-  { name: "School Tie", category: "Uniform / custom", image: "/images/products/school-tie-cutout-v3.png", description: "Custom school ties for uniforms, houses and institutional identity." },
-  { name: "Sublimation Print", category: "Print service", image: "/images/products/sublimation-print-cutout-v3.png", description: "Sublimation printing only, or printing with heat-press application." },
-  { name: "Print + Heat Press", category: "Print service / heat press", image: "/images/products/print-heatpress-cutout-v3.png", description: "Artwork printed and heat-pressed onto the selected garment or material." },
+  { name: "Sublimation Wear", category: "Teamwear / custom print", image: "/images/products/sublimation-wear-hq.jpg", description: "All-over custom printed teamwear for bold, full-surface designs." },
+  { name: "Embroidered Apparel", category: "Apparel / embroidery", image: "/images/products/embroidered-apparel-hq.jpg", description: "Clean embroidered branding for polos, uniforms and everyday apparel." },
+  { name: "Dry-Fit Jackets", category: "Outerwear / teamwear", image: "/images/products/dry-fit-jackets-hq.jpg", description: "Lightweight custom outerwear with athletic styling and branded panels." },
+  { name: "Official / Corporate Wear", category: "Workwear / branding", image: "/images/products/official-corporate-wear-hq.jpg", description: "Professional shirts and coordinated workwear for teams and organisations." },
+  { name: "Sportswear", category: "Performance / custom", image: "/images/products/sportswear-hq.jpg", description: "Custom sports kits designed for teams, clubs and active communities." },
+  { name: "Custom Socks", category: "Accessories / custom", image: "/images/products/custom-socks-hq.jpg", description: "Branded socks with custom colours and artwork for events and teams." },
+  { name: "Custom Caps", category: "Accessories / embroidery", image: "/images/products/custom-caps-hq.jpg", description: "Custom caps finished with embroidered or branded artwork." },
+  { name: "Custom Umbrellas", category: "Accessories / branding", image: "/images/products/custom-umbrellas-hq.jpg", description: "Branded umbrellas for promotions, events and corporate visibility." },
+  { name: "DTF Stickers", category: "Print service / DTF", image: "/images/products/dtf-stickers-hq.jpg", description: "Direct-to-film transfers prepared for custom garment application." },
+  { name: "School Tie", category: "Uniform / custom", image: "/images/products/school-tie-hq.jpg", description: "Custom school ties for uniforms, houses and institutional identity." },
+  { name: "Sublimation Print", category: "Print service", image: "/images/products/sublimation-print-hq.jpg", description: "Sublimation printing only, or printing with heat-press application." },
+  { name: "Print + Heat Press", category: "Print service / heat press", image: "/images/products/print-heatpress-hq.jpg", description: "Artwork printed and heat-pressed onto the selected garment or material." },
 ];
 
 export default function ProductsPage() {
