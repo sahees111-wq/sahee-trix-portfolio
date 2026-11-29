@@ -112,16 +112,14 @@ export function Navbar() {
         >
           {/* Left: Star Geometric Logo + Brand Logo */}
           <a href="#" onClick={handleLogoClick} aria-label="SAHEETRIX home and secret animation" className="flex items-center gap-3 group">
-            {/* Origami 4-point Star Logo */}
-            <div className="w-8 h-8 shrink-0 filter drop-shadow-[0_0_8px_rgba(229,9,20,0.6)] group-hover:scale-110 transition-transform">
-              <svg viewBox="0 0 100 100" className="w-full h-full fill-white">
-                <polygon points="50,5 62,38 95,50 62,62 50,95 38,62 5,50 38,38" fill="#ffffff" />
-                <polygon points="50,5 50,50 38,38" fill="#e50914" opacity="0.85" />
-                <polygon points="95,50 50,50 62,62" fill="#990000" opacity="0.85" />
-                <polygon points="50,95 50,50 62,62" fill="#e50914" opacity="0.65" />
-                <polygon points="5,50 50,50 38,38" fill="#730505" opacity="0.75" />
-              </svg>
-            </div>
+            {
+            <img
+              src="/images/saheetrix-logo.svg"
+              alt="SAHEETRIX logo"
+              width={32}
+              height={32}
+              className="saheetrix-logo-image h-8 w-8 shrink-0 transition-transform group-hover:scale-110"
+            />
 
             <div>
               <div className="font-display font-extrabold tracking-tight text-lg text-white leading-none">
