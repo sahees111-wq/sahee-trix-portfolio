@@ -865,3 +865,65 @@ body {
 .arcade-key {display:inline-flex;min-width:1.9rem;height:1.9rem;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.13);border-bottom-width:3px;border-radius:.45rem;background:rgba(255,255,255,.045);color:#f4f4f5;font-family:var(--font-jetbrains-mono),monospace;font-size:.8rem;}
 .arcade-dpad {display:flex;height:2.8rem;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.12);border-radius:.75rem;background:rgba(255,255,255,.045);color:#fca5a5;transition:background 160ms ease,border-color 160ms ease,color 160ms ease;}
 .arcade-dpad:hover,.arcade-dpad:focus-visible {border-color:rgba(248,113,113,.6);background:rgba(185,28,28,.25);color:white;}
+
+
+/* SAHEETRIX catalogue visual system */
+:root {
+  --saheetrix-red: #f02222;
+  --saheetrix-red-bright: #ff1a26;
+  --saheetrix-red-deep: #990000;
+  --saheetrix-display: "Arial Black", "Arial Narrow", Impact, "Space Grotesk", Arial, sans-serif;
+  --saheetrix-mono: "Space Mono", "JetBrains Mono", Consolas, monospace;
+}
+
+.font-display {
+  font-family: var(--saheetrix-display) !important;
+  font-weight: 900 !important;
+  letter-spacing: -0.045em;
+}
+
+.font-mono {
+  font-family: var(--saheetrix-mono) !important;
+}
+
+.saheetrix-logo-image {
+  object-fit: contain;
+  background: transparent;
+  filter: drop-shadow(0 0 8px rgba(240, 34, 34, 0.6));
+  transform: translateZ(0);
+}
+
+.saheetrix-animated-frame {
+  border: 1px solid rgba(255,255,255,.14);
+  box-shadow: 0 0 30px rgba(229,9,20,.2), 10px 10px 0 rgba(115,5,5,.8);
+}
+
+.saheetrix-animated-frame::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(115deg, transparent 35%, rgba(255,26,38,.18) 48%, transparent 62%);
+  transform: translateX(-120%);
+  animation: saheetrix-frame-scan 4.8s cubic-bezier(.45,0,.55,1) infinite;
+}
+
+@keyframes saheetrix-frame-scan {
+  0%, 18% { transform: translateX(-120%); opacity: 0; }
+  28% { opacity: 1; }
+  65%, 100% { transform: translateX(120%); opacity: 0; }
+}
+
+.saheetrix-fast-pulse {
+  animation: saheetrix-fast-pulse 1.8s ease-in-out infinite;
+}
+
+@keyframes saheetrix-fast-pulse {
+  0%, 100% { box-shadow: 0 0 18px rgba(255,26,38,.22); }
+  50% { box-shadow: 0 0 42px rgba(255,26,38,.58); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .saheetrix-animated-frame::after,
+  .saheetrix-fast-pulse { animation: none !important; }
+}
