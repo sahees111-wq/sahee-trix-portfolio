@@ -188,34 +188,12 @@ export function HeroSection() {
             transition={{ duration: 0.7, delay: 0.7 }}
             className="flex flex-wrap items-center gap-3 sm:gap-4 pt-1"
           >
-            <Magnetic strength={0.24}>
-            <a
-              href="#work"
-              className="group relative inline-flex items-center gap-2.5 px-6 sm:px-7 py-3.5 rounded-full bg-gradient-to-r from-[#ff1a26] via-[#e50914] to-[#990000] text-white font-mono font-bold text-xs uppercase tracking-wider shadow-[0_0_30px_rgba(255,26,38,0.5)] hover:shadow-[0_0_45px_rgba(255,26,38,0.8)] transition-all duration-300 hover:scale-105 active:scale-95"
-            >
-              <span>EXPLORE SELECTED WORK</span>
-              <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
-            </a>
-            </Magnetic>
-
             <a
               href="/products"
-              className="inline-flex items-center gap-2.5 px-6 sm:px-7 py-3.5 rounded-full border border-red-500/50 bg-red-950/35 text-white font-mono font-bold text-xs uppercase tracking-wider hover:bg-red-600 hover:border-red-400 backdrop-blur-md transition-all duration-300 hover:scale-105 active:scale-95"
+              className="saheetrix-products-cta group inline-flex items-center gap-2.5 px-7 sm:px-8 py-3.5 rounded-full bg-gradient-to-r from-[#ff1a26] via-[#e50914] to-[#990000] text-white font-mono font-bold text-xs uppercase tracking-wider shadow-[0_0_26px_rgba(255,26,38,0.6)] transition-all duration-300 hover:shadow-[0_0_48px_rgba(255,26,38,0.95)] hover:scale-105 active:scale-95"
             >
-              PRODUCTS <ArrowRight className="w-4 h-4" />
+              PRODUCTS <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
             </a>
-
-            <Magnetic strength={0.2}>
-            <a
-              href="https://wa.me/94754739447?text=Hi%20Sahee%2C%20I%20would%20like%20to%20hire%20your%20custom%20clothing%20/%20graphic%20design%20services."
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-5 sm:px-6 py-3.5 rounded-full border border-red-500/40 bg-black/60 text-white font-mono font-bold text-xs uppercase tracking-wider hover:bg-red-950/40 hover:border-red-400 backdrop-blur-md shadow-lg transition-all duration-300 hover:scale-105 active:scale-95"
-            >
-              <MessageCircle className="w-4 h-4 text-emerald-400" />
-              <span>HIRE ME: +94 75 473 9447</span>
-            </a>
-            </Magnetic>
 
             <Magnetic strength={0.16}>
               <a href="/play" aria-label="Open the SAHEETRIX Play With Me games portal" className="group inline-flex items-center gap-2 px-5 sm:px-6 py-3.5 rounded-full border border-red-500/50 bg-red-950/35 text-red-100 font-mono font-bold text-xs uppercase tracking-wider hover:bg-red-600 hover:border-red-400 hover:text-white backdrop-blur-md shadow-[0_0_22px_rgba(229,9,20,0.16)] transition-all duration-300 hover:scale-105 active:scale-95">
