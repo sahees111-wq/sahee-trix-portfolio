@@ -12,9 +12,9 @@ const products = [
   { name: "Custom Socks", category: "Accessories / custom", image: "/images/products/custom-socks-hq.jpg", description: "Branded socks with custom colours and artwork for events and teams." },
   { name: "Custom Caps", category: "Accessories / embroidery", image: "/images/products/custom-caps-hq.jpg", description: "Custom caps finished with embroidered or branded artwork." },
   { name: "Custom Umbrellas", category: "Accessories / branding", image: "/images/products/custom-umbrellas-hq.jpg", description: "Branded umbrellas for promotions, events and corporate visibility." },
-  { name: "DTF Stickers", category: "Print service / DTF", image: "/images/products/dtf-stickers.svg", description: "Direct-to-film transfers prepared for custom garment application." },
+  { name: "DTF Stickers", category: "Print service / DTF", image: "/images/products/dtf-stickers-original.jpg", description: "Direct-to-film transfers prepared for custom garment application." },
   { name: "School Tie", category: "Uniform / custom", image: "/images/products/school-tie-hq.jpg", description: "Custom school ties for uniforms, houses and institutional identity." },
-  { name: "Sublimation Print", category: "Print service", image: "/images/products/sublimation-print.svg", description: "Sublimation printing only, or printing with heat-press application." },
+  { name: "Sublimation Print", category: "Print service", image: "/images/products/sublimation-print-original.jpg", description: "Sublimation printing only, or printing with heat-press application." },
   { name: "Print + Heat Press", category: "Print service / heat press", image: "/images/products/print-heatpress-hq.jpg", description: "Artwork printed and heat-pressed onto the selected garment or material." },
 ];
 
