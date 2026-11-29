@@ -15,7 +15,11 @@ const products = [
   ["DTF Stickers","Print service / DTF","/images/products/dtf-hq-transparent.png","Direct-to-film transfers prepared for custom garment application."],
   ["School Tie","Uniform / custom","/images/products/tie-hq-transparent.png","Custom school ties for uniforms, houses and institutional identity."],
   ["Sublimation Print","Print service","/images/products/sublimation-hq-transparent.png","Sublimation printing only, or printing with heat-press application."],
-  ["Print + Heat Press","Print service / heat press","/images/products/heatpress-hq-transparent.png","Artwork printed and heat-pressed onto the selected garment or material."]
+  ["Print + Heat Press","Print service / heat press","/images/products/heatpress-hq-transparent.png","Artwork printed and heat-pressed onto the selected garment or material."],
+  ["Embroidery Logo","Branding / embroidery","/images/products/embroidery-logo.png","Custom embroidered logos and patches for apparel, uniforms and branded garments."],
+  ["Flag Print","Display / custom print","/images/products/flag-print.png","Custom printed flags for events, teams, promotions and brand visibility."],
+  ["Custom Hoodie","Apparel / custom print","/images/products/custom-hoodie.png","Custom hoodies with branded artwork for teams, communities and everyday wear."],
+  ["Clothing Size Label","Apparel / finishing","/images/products/size-label.png","Woven and printed size labels for a clean, professional clothing finish."]
 ] as const;
 
 export default function ProductsPage() {
