@@ -523,9 +523,12 @@
 
 @media (max-width: 767px) {
   .marquee-track,
-  .marquee-track-forward {
+  .marquee-track-forward,
+  .ai-model-marquee-track {
     animation-duration: 16s !important;
     animation-iteration-count: infinite !important;
+    animation-timing-function: linear !important;
+    animation-play-state: running !important;
   }
 }
 
