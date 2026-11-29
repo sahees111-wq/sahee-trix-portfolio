@@ -26,7 +26,7 @@ export default function ProductsPage() {
   return <main className="min-h-screen overflow-x-hidden bg-[#060608] text-zinc-100">
     <header className="sticky top-0 z-30 border-b border-red-500/20 bg-[#060608]/95 px-5 py-4 backdrop-blur-xl sm:px-10">
       <div className="mx-auto flex max-w-7xl items-center justify-between">
-        <Link href="/" className="flex items-center gap-3"><img src="/images/saheetrix-logo-exact.png" alt="SAHEETRIX logo" className="saheetrix-logo-image h-9 w-9"/><span className="font-display text-lg">SAHEETRIX</span></Link>
+        <Link href="/" className="flex items-center gap-3"><img src="/images/saheetrix-logo-final.png" alt="SAHEETRIX logo" className="saheetrix-logo-image h-9 w-9"/><span className="font-display text-lg">SAHEETRIX</span></Link>
         <Link href="/" className="font-mono text-[10px] uppercase tracking-[.2em] text-zinc-400 hover:text-red-400">Back to portfolio</Link>
       </div>
     </header>
