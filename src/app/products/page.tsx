@@ -13,9 +13,9 @@ const products = [
   { name: "Custom Caps", category: "Accessories / embroidery", image: "/images/products/custom-caps-cutout.png", description: "Custom caps finished with embroidered or branded artwork." },
   { name: "Custom Umbrellas", category: "Accessories / branding", image: "/images/products/custom-umbrellas-cutout.png", description: "Branded umbrellas for promotions, events and corporate visibility." },
   { name: "DTF Stickers", category: "Print service / DTF", image: "/images/products/dtf-stickers-cutout.png", description: "Direct-to-film transfers prepared for custom garment application." },
-  { name: "School Tie", category: "Uniform / custom", image: "/images/products/school-tie-cutout.png", description: "Custom school ties for uniforms, houses and institutional identity." },
-  { name: "Sublimation Print", category: "Print service", image: "/images/products/sublimation-print-cutout.png", description: "Sublimation printing only, or printing with heat-press application." },
-  { name: "Print + Heat Press", category: "Print service / heat press", image: "/images/products/print-heatpress-cutout.png", description: "Artwork printed and heat-pressed onto the selected garment or material." },
+  { name: "School Tie", category: "Uniform / custom", image: "/images/products/school-tie-cutout-v3.png", description: "Custom school ties for uniforms, houses and institutional identity." },
+  { name: "Sublimation Print", category: "Print service", image: "/images/products/sublimation-print-cutout-v3.png", description: "Sublimation printing only, or printing with heat-press application." },
+  { name: "Print + Heat Press", category: "Print service / heat press", image: "/images/products/print-heatpress-cutout-v3.png", description: "Artwork printed and heat-pressed onto the selected garment or material." },
 ];
 
 export default function ProductsPage() {
