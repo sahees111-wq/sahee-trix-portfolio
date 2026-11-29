@@ -90,16 +90,14 @@ export function HeroSection() {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="inline-flex max-w-full flex-wrap items-center justify-center gap-2 sm:gap-3 px-3 sm:px-4 py-2 rounded-full border border-red-500/40 bg-red-950/40 backdrop-blur-md self-start shadow-[0_0_20px_rgba(229,9,20,0.25)]"
           >
-            {/* Origami Star */}
-            <div className="w-4 h-4 shrink-0">
-              <svg viewBox="0 0 100 100" className="w-full h-full fill-white">
-                <polygon points="50,5 62,38 95,50 62,62 50,95 38,62 5,50 38,38" fill="#ffffff" />
-                <polygon points="50,5 50,50 38,38" fill="#e50914" />
-                <polygon points="95,50 50,50 62,62" fill="#990000" />
-                <polygon points="50,95 50,50 62,62" fill="#e50914" />
-                <polygon points="5,50 50,50 38,38" fill="#730505" />
-              </svg>
-            </div>
+            {
+            <img
+              src="/images/saheetrix-logo.svg"
+              alt="SAHEETRIX logo"
+              width={20}
+              height={20}
+              className="saheetrix-logo-image h-5 w-5 shrink-0"
+            />
             <span className="font-mono text-[9px] sm:text-xs tracking-[0.12em] sm:tracking-[0.2em] leading-snug text-center uppercase text-red-100 font-bold">
               DESIGN • DEVELOPMENT • DIGITAL EXPERIENCES
             </span>
@@ -258,7 +256,7 @@ export function HeroSection() {
               transformPerspective: 1000,
               transformStyle: "preserve-3d",
             }}
-            className="hero-portrait-tilt fx-neon-border relative w-full max-w-[340px] sm:max-w-[380px] lg:max-w-[360px] xl:max-w-[390px] rounded-3xl p-1.5 bg-gradient-to-b from-red-500 via-red-900 to-red-950 shadow-[0_0_50px_rgba(229,9,20,0.45)] backdrop-blur-xl group ml-auto flex flex-col"
+            className="hero-portrait-tilt saheetrix-animated-frame saheetrix-fast-pulse fx-neon-border relative w-full max-w-[340px] sm:max-w-[380px] lg:max-w-[360px] xl:max-w-[390px] rounded-3xl p-1.5 bg-gradient-to-b from-red-500 via-red-900 to-red-950 shadow-[0_0_50px_rgba(229,9,20,0.45)] backdrop-blur-xl group ml-auto flex flex-col"
           >
             {/* Glowing Red Backdrop */}
             <div className="absolute -inset-2 rounded-3xl bg-gradient-to-tr from-red-600/60 via-rose-600/40 to-red-900/50 blur-2xl opacity-80 group-hover:opacity-100 transition-opacity duration-700 pointer-events-none" />
