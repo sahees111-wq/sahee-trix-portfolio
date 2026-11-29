@@ -44,6 +44,7 @@ export const siteConfig = {
     { name: "Email", url: "mailto:saheetrix@gmail.com", icon: "Mail" },
   ],
   navLinks: [
+    { name: "PRODUCTS", href: "/products" },
     { name: "WORK", href: "#work" },
     { name: "ABOUT", href: "#about" },
     { name: "SERVICES", href: "#services" },
