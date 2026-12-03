@@ -33,8 +33,8 @@ export default function ProductsPage() {
     <section className="border-b border-white/10 bg-plus-pattern px-5 pb-16 pt-24 sm:px-10 sm:pt-32">
       <div className="mx-auto max-w-7xl">
         <p className="font-mono text-[10px] uppercase tracking-[.28em] text-red-400">SAHEETRIX / PRODUCTS CATALOGUE</p>
-        <h1 className="font-display mt-5 max-w-4xl text-5xl uppercase leading-[.9] text-white sm:text-7xl lg:text-8xl">Custom apparel<span className="text-red-500">.</span></h1>
-        <p className="mt-7 max-w-2xl font-mono text-sm leading-7 text-zinc-400">Explore custom apparel, accessories and print services. Contact SAHEETRIX through WhatsApp or email for product details.</p>
+        <h1 className="font-display mt-5 max-w-4xl text-5xl uppercase leading-[.9] text-white sm:text-7xl lg:text-8xl">Custom products<span className="text-red-500">.</span></h1>
+        <p className="mt-7 max-w-2xl font-mono text-sm leading-7 text-zinc-400">Explore custom apparel, accessories, branded essentials and print services. Contact SAHEETRIX for any product details or custom requirements.</p>
         <div className="mt-8 flex flex-wrap gap-3"><a href="https://wa.me/94754739447?text=Hi%20SAHEETRIX%2C%20I%20want%20to%20enquire%20about%20your%20products." target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 bg-red-600 px-5 py-3 font-mono text-xs font-bold uppercase tracking-wider text-white hover:bg-red-500"><MessageCircle className="h-4 w-4"/> WhatsApp enquiry</a><a href="mailto:saheetrix@gmail.com?subject=SAHEETRIX%20product%20enquiry" className="inline-flex items-center gap-2 border border-white/20 px-5 py-3 font-mono text-xs font-bold uppercase tracking-wider hover:border-red-400"><Mail className="h-4 w-4"/> Email enquiry</a></div>
       </div>
     </section>
