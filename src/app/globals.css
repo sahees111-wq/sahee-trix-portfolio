@@ -1100,7 +1100,57 @@ span {
 
 .catalogue-card {
   isolation: isolate;
+  border-radius: 18px;
   transition: transform .45s cubic-bezier(.22,1,.36,1), border-color .45s ease, box-shadow .45s ease, background-color .45s ease;
+}
+
+.catalogue-grid-head {
+  position: relative;
+}
+
+.catalogue-grid-head::after {
+  content: "";
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 130px;
+  height: 1px;
+  background: linear-gradient(90deg, #ff2635, transparent);
+  box-shadow: 0 0 14px rgba(255, 26, 38, .7);
+}
+
+.catalogue-image-grid {
+  opacity: .25;
+  background-image: linear-gradient(rgba(255,255,255,.06) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.06) 1px, transparent 1px);
+  background-size: 24px 24px;
+  mask-image: radial-gradient(circle at center, black, transparent 76%);
+}
+
+.catalogue-orbit {
+  box-shadow: inset 0 0 34px rgba(255, 26, 38, .12), 0 0 30px rgba(255, 26, 38, .1);
+  animation: catalogue-orbit 12s linear infinite;
+}
+
+.catalogue-card-tag {
+  border: 1px solid rgba(255, 70, 80, .35);
+  border-radius: 999px;
+  background: rgba(7, 7, 10, .7);
+  backdrop-filter: blur(8px);
+  padding: 5px 8px;
+  color: #fecaca;
+  font-family: var(--font-mono, monospace);
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.catalogue-card-link svg {
+  transition: transform .3s ease;
+}
+
+.catalogue-card:hover .catalogue-card-link svg {
+  transform: translate(3px, -3px);
 }
 
 .catalogue-card::before {
@@ -1156,8 +1206,15 @@ span {
   58%, 100% { transform: translateX(760%) skewX(-18deg); opacity: 0; }
 }
 
+@keyframes catalogue-orbit {
+  from { transform: translate(-50%, -50%) rotate(0deg) scale(1); }
+  50% { transform: translate(-50%, -50%) rotate(180deg) scale(1.08); }
+  to { transform: translate(-50%, -50%) rotate(360deg) scale(1); }
+}
+
 @media (max-width: 767px) {
   .catalogue-status { backdrop-filter: none; }
   .catalogue-card:hover { transform: none; }
   .catalogue-card::after { display: none; }
+  .catalogue-orbit { animation: none; }
 }
