@@ -1080,3 +1080,84 @@ span {
     max-width: 100%;
   }
 }
+
+
+/* Product catalogue: layered red glow, glass surface and restrained hover motion. */
+.catalogue-status {
+  border: 1px solid rgba(255, 66, 75, 0.38);
+  background: rgba(35, 8, 12, 0.56);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.07), 0 0 28px rgba(255, 26, 38, .14);
+  backdrop-filter: blur(12px);
+}
+
+.catalogue-light-streak {
+  opacity: .22;
+  transform: skewX(-18deg);
+  background: linear-gradient(90deg, transparent, rgba(255, 26, 38, .85), transparent);
+  filter: blur(18px);
+  animation: catalogue-light-sweep 14s cubic-bezier(.45,0,.55,1) infinite;
+}
+
+.catalogue-card {
+  isolation: isolate;
+  transition: transform .45s cubic-bezier(.22,1,.36,1), border-color .45s ease, box-shadow .45s ease, background-color .45s ease;
+}
+
+.catalogue-card::before {
+  content: "";
+  position: absolute;
+  z-index: 10;
+  top: 0;
+  left: 14%;
+  right: 14%;
+  height: 1px;
+  opacity: .22;
+  background: linear-gradient(90deg, transparent, #ff3945, transparent);
+  transition: left .45s ease, right .45s ease, opacity .45s ease;
+}
+
+.catalogue-card::after {
+  content: "";
+  position: absolute;
+  z-index: 20;
+  top: -30%;
+  bottom: -30%;
+  left: -24%;
+  width: 16%;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateX(-210%) skewX(-18deg);
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,.28), transparent);
+  mix-blend-mode: screen;
+  transition: transform .85s cubic-bezier(.22,1,.36,1), opacity .22s ease;
+}
+
+.catalogue-card:hover {
+  transform: translateY(-9px);
+  border-color: rgba(255, 49, 59, .6);
+  background: #120b0e;
+  box-shadow: 0 24px 58px -26px rgba(255, 26, 38, .58);
+}
+
+.catalogue-card:hover::before {
+  left: 5%;
+  right: 5%;
+  opacity: 1;
+}
+
+.catalogue-card:hover::after {
+  opacity: .9;
+  transform: translateX(770%) skewX(-18deg);
+}
+
+@keyframes catalogue-light-sweep {
+  0%, 16% { transform: translateX(0) skewX(-18deg); opacity: 0; }
+  28% { opacity: .22; }
+  58%, 100% { transform: translateX(760%) skewX(-18deg); opacity: 0; }
+}
+
+@media (max-width: 767px) {
+  .catalogue-status { backdrop-filter: none; }
+  .catalogue-card:hover { transform: none; }
+  .catalogue-card::after { display: none; }
+}
