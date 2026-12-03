@@ -11,14 +11,16 @@ export const siteConfig = {
     "Brand & Visual Designer",
     "UI/UX Designer",
     "Creative Developer",
+    "Print File Making Expert",
+    "AI Workflow Expert",
   ],
-  bio: "Designer and developer with 3+ years of experience creating distinctive brand identities, graphic design systems, responsive websites, and digital experiences for worldwide brands.",
+  bio: "Designer and developer with 5+ years of experience creating distinctive brand identities, graphic design systems, responsive websites, and digital experiences for worldwide brands.",
   aboutText: [
     "I turn ideas into compelling visual identities and digital experiences. My work brings together thoughtful graphic design, brand systems, and responsive web development for worldwide brands.",
     "From the first concept to the final launch, I combine creative direction, visual design, UI/UX, and front-end development to build purposeful, polished digital experiences.",
   ],
   stats: [
-    { value: "3+", label: "Years of Creative Experience", suffix: "" },
+    { value: "5+", label: "Years of Creative Experience", suffix: "" },
     { value: "360°", label: "Digital to Print Workflow", suffix: "" },
   ],
   contact: {
