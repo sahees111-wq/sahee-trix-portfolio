@@ -82,7 +82,7 @@ export function HeroSection() {
 
       <div className="relative z-10 w-full max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center min-h-[calc(100vh-140px)]">
         {/* LEFT COLUMN: Clean Full Name & Editorial Typography (No Overlap) */}
-        <div className="lg:col-span-7 xl:col-span-7 flex flex-col items-center lg:items-start justify-center text-center lg:text-left space-y-6 sm:space-y-7 z-10 pr-0 lg:pr-4">
+        <div className="order-1 lg:col-span-4 xl:col-span-4 flex flex-col items-center lg:items-start justify-center text-center lg:text-left space-y-6 sm:space-y-7 z-10 pr-0 lg:pr-2">
           {/* Top Brand Pill with Star Icon */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -139,12 +139,15 @@ export function HeroSection() {
             </p>
           </div>
 
+          {/* RIGHT COLUMN: Creative Positioning, Experience & Actions */}
+        <div className="order-3 lg:col-span-4 xl:col-span-4 flex flex-col items-center lg:items-start justify-center text-center lg:text-left space-y-6 sm:space-y-7 z-10 pl-0 lg:pl-2">
+
           {/* Animated Role Badge Pill */}
           <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.6, delay: 0.5 }}
-            className="flex items-center justify-center gap-3"
+            className="flex items-center justify-center lg:justify-start gap-3"
           >
             <div className="h-9 sm:h-10 px-4 sm:px-5 rounded-xl bg-red-950/60 border border-red-500/50 flex items-center shadow-[0_0_20px_rgba(229,9,20,0.3)] backdrop-blur-md">
               <motion.span
@@ -161,6 +164,16 @@ export function HeroSection() {
             <span className="text-red-400 font-mono text-xs font-bold hidden sm:inline-block">
               // NO: +94 75 473 9447
             </span>
+          </motion.div>
+
+          <motion.div
+            initial={{ opacity: 0, y: 12 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, delay: 0.56 }}
+            className="inline-flex items-center gap-2 rounded-full border border-red-500/30 bg-black/25 px-4 py-2 font-mono text-[10px] font-bold uppercase tracking-[0.14em] text-red-100 shadow-[0_0_18px_rgba(229,9,20,0.12)]"
+          >
+            <Sparkles className="h-3.5 w-3.5 text-red-400" />
+            <span>5+ Years of Creative Experience</span>
           </motion.div>
 
           {/* Main Statement */}
@@ -186,7 +199,7 @@ export function HeroSection() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.7 }}
-            className="flex w-full flex-wrap items-center justify-center gap-3 sm:gap-4 pt-1"
+            className="flex w-full flex-wrap items-center justify-center lg:justify-start gap-3 sm:gap-4 pt-1"
           >
             <a
               href="/products"
@@ -226,8 +239,8 @@ export function HeroSection() {
           </motion.div>
         </div>
 
-        {/* RIGHT COLUMN: Official Studio Portrait with 100% Full Unobstructed Face */}
-        <div className="lg:col-span-5 xl:col-span-5 flex items-center justify-center lg:justify-end relative">
+        {/* CENTER COLUMN: Official Studio Portrait */}
+        <div className="order-2 lg:order-2 lg:col-span-4 xl:col-span-4 flex items-center justify-center relative">
           <motion.div
             initial={{ opacity: 0, scale: 0.9, y: 30 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
