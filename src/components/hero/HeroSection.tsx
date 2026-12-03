@@ -138,8 +138,9 @@ export function HeroSection() {
               THARMARAJA SAHEEVAN / SAHEETRIX
             </p>
           </div>
+        </div>
 
-          {/* RIGHT COLUMN: Creative Positioning, Experience & Actions */}
+        {/* RIGHT COLUMN: Creative Positioning, Experience & Actions */}
         <div className="order-3 lg:col-span-4 xl:col-span-4 flex flex-col items-center lg:items-start justify-center text-center lg:text-left space-y-6 sm:space-y-7 z-10 pl-0 lg:pl-2">
 
           {/* Animated Role Badge Pill */}
