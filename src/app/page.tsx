@@ -7,6 +7,7 @@ import { MouseGradientMesh } from "@/components/effects/MouseGradientMesh";
 import { CustomCursor } from "@/components/cursor/CustomCursor";
 import { ScrollReveal } from "@/components/effects/ScrollReveal";
 import { AmbientParticles } from "@/components/effects/AmbientParticles";
+import { CinematicMotion } from "@/components/effects/CinematicMotion";
 import { Navbar } from "@/components/navigation/Navbar";
 import { HeroSection } from "@/components/hero/HeroSection";
 import { AboutSection } from "@/components/about/AboutSection";
@@ -68,6 +69,7 @@ export default function Home() {
   return (
     <main id="site-top" className="relative min-h-screen bg-[#08080a] text-zinc-100 selection:bg-[#e50914] selection:text-white">
       <ScrollReveal />
+      <CinematicMotion />
       <AmbientParticles />
       {/* Intro Loader */}
       {!introCompleted && (

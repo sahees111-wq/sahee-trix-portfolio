@@ -1218,3 +1218,96 @@ span {
   .catalogue-card::after { display: none; }
   .catalogue-orbit { animation: none; }
 }
+
+/* Cinematic fashion-style motion system: one restrained visual language that
+   ties every existing section together without making the site feel noisy. */
+.cinematic-vignette {
+  position: fixed;
+  z-index: 0;
+  inset: 0;
+  pointer-events: none;
+  opacity: .7;
+  background:
+    radial-gradient(ellipse at 50% calc(14% + (var(--site-scroll-progress, 0) * 70%)), rgba(255, 26, 38, .07), transparent 35%),
+    linear-gradient(90deg, rgba(0,0,0,.26), transparent 14%, transparent 86%, rgba(0,0,0,.26));
+  transition: opacity .6s ease;
+}
+
+.cinematic-progress {
+  position: fixed;
+  z-index: 70;
+  right: clamp(12px, 1.6vw, 28px);
+  top: 50%;
+  width: 2px;
+  height: 92px;
+  transform: translateY(-50%);
+  border-radius: 999px;
+  background: rgba(255,255,255,.14);
+  overflow: hidden;
+  box-shadow: 0 0 20px rgba(255, 26, 38, .16);
+}
+
+.cinematic-progress span {
+  display: block;
+  width: 100%;
+  height: 100%;
+  transform: scaleY(var(--site-scroll-progress, 0));
+  transform-origin: top;
+  border-radius: inherit;
+  background: linear-gradient(#ff6972, #e50914 55%, #85020a);
+  box-shadow: 0 0 12px #ff1a26;
+  transition: transform .08s linear;
+}
+
+.cinematic-index {
+  position: fixed;
+  z-index: 65;
+  right: 21px;
+  bottom: 28px;
+  pointer-events: none;
+  color: rgba(255,255,255,.42);
+  font-family: var(--font-jetbrains-mono), monospace;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: .18em;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+}
+
+.cinematic-section {
+  scroll-margin-top: 92px;
+  position: relative;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .cinematic-interaction {
+    translate: 0 0;
+    transition: translate .32s cubic-bezier(.22, 1, .36, 1), filter .32s ease, box-shadow .32s ease;
+    will-change: translate;
+  }
+
+  .cinematic-interaction:hover {
+    translate: 0 -2px;
+    filter: brightness(1.08);
+  }
+
+  .cinematic-interaction:active {
+    translate: 0 0;
+    transition-duration: .12s;
+  }
+
+  .cinematic-section.is-scroll-revealed {
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.018);
+  }
+}
+
+@media (max-width: 767px), (prefers-reduced-motion: reduce) {
+  .cinematic-progress,
+  .cinematic-index {
+    display: none;
+  }
+
+  .cinematic-vignette {
+    opacity: .35;
+  }
+}
