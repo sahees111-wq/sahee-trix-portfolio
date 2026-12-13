@@ -6,6 +6,7 @@ import { ArrowRight, Sparkles, ChevronDown, Layers, Printer, Shirt, MessageCircl
 import dynamic from "next/dynamic";
 import { siteConfig } from "@/data/siteConfig";
 import { Magnetic } from "@/components/effects/Magnetic";
+import { HeroMarquees } from "@/components/hero/HeroMarquees";
 
 const HeroScene = dynamic(
   () => import("@/components/3d/HeroScene").then((mod) => mod.HeroScene),
@@ -69,7 +70,7 @@ export function HeroSection() {
   };
 
   return (
-    <section className="hero-safe-screen fx-animated-section fx-hero-radiance relative w-full min-h-screen flex items-center justify-center pt-24 pb-16 px-4 sm:px-6 lg:px-12 overflow-hidden bg-[#060608]">
+    <section className="hero-safe-screen fx-animated-section fx-hero-radiance relative w-full min-h-screen flex items-center justify-center pt-48 pb-16 px-4 sm:px-6 lg:px-12 overflow-hidden bg-[#060608]">
       {/* 3D Canvas Background */}
       {showScene && <HeroScene />}
 
@@ -79,6 +80,9 @@ export function HeroSection() {
       {/* Large Crimson Radial Spotlight in Background */}
       <div className="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[900px] h-[600px] bg-red-600/[0.18] rounded-full blur-[180px] pointer-events-none z-[1]" />
       <div className="absolute top-1/4 -left-40 w-80 h-80 bg-red-500/[0.12] rounded-full blur-[140px] pointer-events-none z-[1]" />
+
+      {/* Two continuous top lanes: services first, creative tools second. */}
+      <HeroMarquees />
 
       <div className="relative z-10 w-full max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center min-h-[calc(100vh-140px)]">
         {/* LEFT COLUMN: Clean Full Name & Editorial Typography (No Overlap) */}

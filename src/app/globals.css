@@ -1481,3 +1481,98 @@ span {
   .motion-line-art path, .motion-line-art circle { stroke-dashoffset: 0; }
   .motion-chapter, .motion-bento-card, .motion-rail-card { transition: none; }
 }
+
+/* Hero capability lanes: two compact marquees introduce the work and the
+   tools before the main editorial hero statement. */
+.hero-marquees {
+  position: absolute;
+  z-index: 12;
+  top: 5.1rem;
+  left: 0;
+  width: 100%;
+  display: grid;
+  gap: 8px;
+  pointer-events: none;
+}
+
+.hero-marquee-row {
+  display: grid;
+  grid-template-columns: 116px 1fr;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.hero-marquee-row > p {
+  margin: 0;
+  padding-left: clamp(16px, 4vw, 58px);
+  color: rgba(255, 190, 195, .72);
+  font: 700 8px var(--font-jetbrains-mono), monospace;
+  letter-spacing: .17em;
+  white-space: nowrap;
+}
+
+.hero-marquee-row > p span { color: #ff2635; }
+
+.hero-marquee-viewport {
+  min-width: 0;
+  overflow: hidden;
+  mask-image: linear-gradient(90deg, transparent, black 4%, black 96%, transparent);
+}
+
+.hero-marquee-track {
+  display: flex;
+  width: max-content;
+  gap: 10px;
+  padding: 1px 8px;
+  animation-duration: 42s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  will-change: transform;
+}
+
+.hero-marquee-forward { animation-name: hero-marquee-forward; }
+.hero-marquee-reverse { animation-name: hero-marquee-reverse; }
+
+.hero-marquee-card {
+  width: 212px;
+  min-height: 50px;
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 10px;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,.11);
+  border-radius: 13px;
+  padding: 8px 11px;
+  background: linear-gradient(110deg, rgba(255,255,255,.065), rgba(12,8,10,.7));
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.07), 0 10px 20px -18px rgba(0,0,0,.95);
+  backdrop-filter: blur(11px);
+  -webkit-backdrop-filter: blur(11px);
+}
+
+.hero-marquee-card > span:last-child { display: grid; gap: 2px; min-width: 0; }
+.hero-marquee-card strong { overflow: hidden; color: #f4f4f5; font: 800 12px/1 var(--font-syne), sans-serif; text-overflow: ellipsis; white-space: nowrap; }
+.hero-marquee-card small { overflow: hidden; color: #a1a1aa; font: 700 8px/1.2 var(--font-jetbrains-mono), monospace; letter-spacing: .07em; text-overflow: ellipsis; white-space: nowrap; }
+.hero-marquee-icon { display: grid; width: 28px; height: 28px; flex: 0 0 auto; place-items: center; border: 1px solid rgba(255, 48, 60, .4); border-radius: 9px; background: rgba(229,9,20,.12); color: #ff5964; font-size: 15px; box-shadow: 0 0 18px rgba(255,26,38,.13); }
+.hero-tool-card img { width: 26px; height: 26px; flex: 0 0 auto; object-fit: contain; }
+
+.hero-marquee-viewport:hover .hero-marquee-track { animation-play-state: paused; }
+
+@keyframes hero-marquee-forward { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@keyframes hero-marquee-reverse { from { transform: translateX(-50%); } to { transform: translateX(0); } }
+
+@media (max-width: 767px) {
+  .hero-marquees { top: 4.55rem; gap: 6px; }
+  .hero-marquee-row { grid-template-columns: 92px 1fr; gap: 5px; }
+  .hero-marquee-row > p { padding-left: 10px; font-size: 7px; letter-spacing: .1em; }
+  .hero-marquee-card { width: 168px; min-height: 42px; border-radius: 11px; padding: 7px 9px; gap: 8px; }
+  .hero-marquee-icon, .hero-tool-card img { width: 23px; height: 23px; }
+  .hero-marquee-card strong { font-size: 10px; }
+  .hero-marquee-card small { font-size: 7px; }
+  .hero-marquee-track { gap: 7px; animation-duration: 34s; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-marquee-track { animation: none; }
+}
