@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { ArrowUpRight, Mail, MessageCircle } from "lucide-react";
+import dFashionProducts from "@/data/dFashionProducts.json";
 
 const products = [
   ["Sublimation Wear","Teamwear / custom print","/images/products/sublimation-wear-hq.jpg","All-over custom printed teamwear for bold, full-surface designs."],
@@ -52,11 +53,11 @@ export default function ProductsPage() {
     </section>
     <section className="relative mx-auto max-w-7xl px-5 py-12 sm:px-10">
       <div className="catalogue-grid-head mb-6 flex flex-wrap items-center justify-between gap-3 border-y border-white/10 py-3 font-mono text-[9px] uppercase tracking-[.18em] text-zinc-500">
-        <span>Catalogue / {products.length.toString().padStart(2, "0")} custom solutions</span><span className="flex items-center gap-2 text-red-300"><i className="h-1.5 w-1.5 rounded-full bg-red-500 shadow-[0_0_12px_#ff1a26]" /> Built for your brief</span>
+        <span>Catalogue / {(products.length + dFashionProducts.length).toString().padStart(2, "0")} custom solutions</span><span className="flex items-center gap-2 text-red-300"><i className="h-1.5 w-1.5 rounded-full bg-red-500 shadow-[0_0_12px_#ff1a26]" /> Built for your brief</span>
       </div>
       <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-      {products.map(([name,category,image,description],i)=><article key={name} className="catalogue-card group relative overflow-hidden border border-white/10 bg-[#0d0d10]">
-        <div className="relative aspect-[1.15] overflow-hidden border-b border-red-500/30 bg-[#08080a] p-3"><div aria-hidden className="catalogue-image-grid absolute inset-0" /><div aria-hidden className="catalogue-orbit absolute left-1/2 top-1/2 h-44 w-44 -translate-x-1/2 -translate-y-1/2 rounded-full border border-red-400/20" /><div aria-hidden className="absolute inset-0 bg-[radial-gradient(circle_at_50%_10%,rgba(255,26,38,.18),transparent_55%)]" /><img src={image} alt={name} className="product-card-image relative h-full w-full object-contain transition duration-700 sm:group-hover:scale-[1.06]" loading="eager" decoding="sync"/><span className="catalogue-card-tag absolute left-3 top-3">Custom order</span><span className="absolute right-3 top-3 font-mono text-[10px] text-red-300">{(i+1).toString().padStart(2, "0")}</span></div>
+      {[...products, ...dFashionProducts].map(([name,category,image,description],i)=><article key={`${name}-${i}`} className="catalogue-card group relative overflow-hidden border border-white/10 bg-[#0d0d10]">
+        <div className="relative aspect-[1.15] overflow-hidden border-b border-red-500/30 bg-[#08080a] p-3"><div aria-hidden className="catalogue-image-grid absolute inset-0" /><div aria-hidden className="catalogue-orbit absolute left-1/2 top-1/2 h-44 w-44 -translate-x-1/2 -translate-y-1/2 rounded-full border border-red-400/20" /><div aria-hidden className="absolute inset-0 bg-[radial-gradient(circle_at_50%_10%,rgba(255,26,38,.18),transparent_55%)]" /><img src={image} alt={name} className="product-card-image relative h-full w-full object-contain transition duration-700 sm:group-hover:scale-[1.06]" loading={i < 4 ? "eager" : "lazy"} decoding="async"/><span className="catalogue-card-tag absolute left-3 top-3">Custom order</span><span className="absolute right-3 top-3 font-mono text-[10px] text-red-300">{(i+1).toString().padStart(2, "0")}</span></div>
         <div className="p-5"><p className="font-mono text-[9px] uppercase tracking-[.16em] text-zinc-500">{category}</p><h2 className="font-display mt-3 text-2xl uppercase leading-none text-white">{name}</h2><p className="mt-3 min-h-12 font-mono text-xs leading-5 text-zinc-400">{description}</p><a href={`https://wa.me/94754739447?text=Hi%20SAHEETRIX%2C%20I%20want%20details%20about%20${encodeURIComponent(name)}.`} target="_blank" rel="noreferrer" className="catalogue-card-link mt-5 inline-flex items-center gap-2 font-mono text-[10px] font-bold uppercase tracking-wider text-red-400">Ask about this product <ArrowUpRight className="h-3.5 w-3.5"/></a></div>
       </article>)}
       </div>
