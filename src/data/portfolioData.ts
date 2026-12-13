@@ -124,8 +124,8 @@ export const portfolioProjects: Project[] = [
     year: "CONCEPT",
     tagline: "Dynamic visual identity and generative design system for an advanced robotics lab",
     description: "Modular brand identity system, custom grid typography, dynamic iconography, design guidelines, and cohesive corporate stationery.",
-    thumbnail: "https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200&auto=format&fit=crop",
-    heroImage: "https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1800&auto=format&fit=crop",
+    thumbnail: "/images/portfolio/nexus-brand.png",
+    heroImage: "/images/portfolio/nexus-brand.png",
     gallery: [
       {
         url: "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?q=80&w=1200&auto=format&fit=crop",
@@ -157,8 +157,8 @@ export const portfolioProjects: Project[] = [
     year: "CONCEPT",
     tagline: "Omnichannel launch campaign spanning digital ads, billboard prints, and influencer kits",
     description: "End-to-end creative direction for a national energy beverage launch, merging 3D can renders, high-energy social media assets, and large-format outdoor billboards.",
-    thumbnail: "https://images.unsplash.com/photo-1622543925917-763c34d1a86e?q=80&w=1200&auto=format&fit=crop",
-    heroImage: "https://images.unsplash.com/photo-1622543925917-763c34d1a86e?q=80&w=1800&auto=format&fit=crop",
+    thumbnail: "/images/portfolio/hyperdrive-campaign.png",
+    heroImage: "/images/portfolio/hyperdrive-campaign.png",
     gallery: [
       {
         url: "https://images.unsplash.com/photo-1622543925917-763c34d1a86e?q=80&w=1200&auto=format&fit=crop",
@@ -196,8 +196,8 @@ export const portfolioProjects: Project[] = [
     year: "CONCEPT",
     tagline: "Futuristic editorial lookbook blending prompt engineering, digital painting, and composite retouching",
     description: "Cutting-edge AI-assisted visual campaign creating impossible haute-couture apparel landscapes and photorealistic textile renders for a seasonal lookbook.",
-    thumbnail: "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=1200&auto=format&fit=crop",
-    heroImage: "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=1800&auto=format&fit=crop",
+    thumbnail: "/images/portfolio/synthvisions-lookbook.png",
+    heroImage: "/images/portfolio/synthvisions-lookbook.png",
     gallery: [
       {
         url: "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=1200&auto=format&fit=crop",
@@ -229,8 +229,8 @@ export const portfolioProjects: Project[] = [
     year: "CONCEPT",
     tagline: "Viral animated social grid, artist lineup reveals, and stage visuals",
     description: "Complete social media design package with 60+ kinetic story templates, feed carousels, VIP badge print files, and animated stage loop screens.",
-    thumbnail: "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=1200&auto=format&fit=crop",
-    heroImage: "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?q=80&w=1800&auto=format&fit=crop",
+    thumbnail: "/images/portfolio/neon-horizon.png",
+    heroImage: "/images/portfolio/neon-horizon.png",
     gallery: [
       {
         url: "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=1200&auto=format&fit=crop",
