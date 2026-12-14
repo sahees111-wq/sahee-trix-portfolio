@@ -6,6 +6,7 @@ import { ArrowRight, Sparkles, ChevronDown, Layers, Printer, Shirt, MessageCircl
 import dynamic from "next/dynamic";
 import { siteConfig } from "@/data/siteConfig";
 import { Magnetic } from "@/components/effects/Magnetic";
+import { HeroGlassElements } from "@/components/hero/HeroGlassElements";
 
 const HeroScene = dynamic(
   () => import("@/components/3d/HeroScene").then((mod) => mod.HeroScene),
@@ -80,6 +81,8 @@ export function HeroSection() {
       {/* Large Crimson Radial Spotlight in Background */}
       <div className="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[900px] h-[600px] bg-red-600/[0.18] rounded-full blur-[180px] pointer-events-none z-[1]" />
       <div className="absolute top-1/4 -left-40 w-80 h-80 bg-red-500/[0.12] rounded-full blur-[140px] pointer-events-none z-[1]" />
+
+      <HeroGlassElements />
 
 
       <div className="relative z-10 w-full max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center min-h-[calc(100vh-140px)]">

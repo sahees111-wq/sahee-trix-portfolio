@@ -2,6 +2,25 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Translucent dimensional accents stay behind the hero content. */
+.hero-glass-field { position:absolute; inset:0; z-index:3; overflow:hidden; pointer-events:none; perspective:900px; }
+.hero-glass-parallax { position:absolute; inset:0; transform:translate3d(var(--hero-pointer-x,0px),calc(var(--hero-pointer-y,0px) + var(--hero-scroll-depth,0px)),0); transition:transform .8s cubic-bezier(.2,.7,.2,1); }
+.hero-glass-ring { position:absolute; width:clamp(130px,15vw,240px); aspect-ratio:1; border-radius:50%; border:1px solid rgba(255,100,110,.45); box-shadow:inset 0 0 22px rgba(255,39,54,.15),0 0 24px rgba(255,24,40,.12); background:linear-gradient(135deg,rgba(255,110,120,.09),transparent 48%,rgba(210,0,25,.07)); animation:hero-glass-float 9s ease-in-out infinite alternate; }
+.hero-glass-ring::before,.hero-glass-ring::after { content:""; position:absolute; inset:13%; border:1px solid rgba(255,95,105,.24); border-radius:50%; transform:rotateX(68deg) rotateZ(25deg); }
+.hero-glass-ring::after { inset:25%; transform:rotateY(65deg) rotateZ(-30deg); }
+.hero-glass-ring i { position:absolute; top:16%; left:17%; width:8px; height:8px; border-radius:50%; background:#ff6470; box-shadow:0 0 16px #ff2635; }
+.hero-glass-ring-left { top:22%; left:3%; transform:rotateX(58deg) rotateY(15deg); }
+.hero-glass-ring-right { bottom:18%; right:3%; width:clamp(110px,12vw,190px); animation-delay:-4s; transform:rotateX(65deg) rotateY(-20deg); }
+.hero-glass-cube { position:absolute; width:clamp(40px,5vw,75px); aspect-ratio:1; border:1px solid rgba(255,115,125,.45); border-radius:8px; background:linear-gradient(135deg,rgba(255,130,140,.18),rgba(140,0,20,.04) 50%,rgba(255,35,55,.16)); box-shadow:inset 0 1px 4px rgba(255,255,255,.15),0 0 28px rgba(255,30,50,.18); transform:rotate(35deg) skew(-7deg,-7deg); animation:hero-glass-cube-float 8s ease-in-out infinite alternate; }
+.hero-glass-cube i { position:absolute; inset:14%; border:1px solid rgba(255,100,110,.23); border-radius:4px; }
+.hero-glass-cube-left { left:11%; bottom:25%; }
+.hero-glass-cube-right { right:10%; top:23%; animation-delay:-3s; }
+.hero-glass-orbit { position:absolute; right:0; top:17%; width:26vw; height:26vw; max-width:380px; max-height:380px; border:1px solid rgba(255,65,80,.16); border-radius:50%; transform:rotateX(70deg) rotateZ(-28deg); }
+@keyframes hero-glass-float { to { translate:0 -20px; rotate:12deg; } }
+@keyframes hero-glass-cube-float { to { translate:0 -20px; rotate:20deg; } }
+@media (max-width:767px) { .hero-glass-ring { opacity:.35; width:100px; } .hero-glass-ring-left { top:16%; left:-36px; } .hero-glass-ring-right { right:-40px; bottom:28%; } .hero-glass-cube { width:36px; opacity:.4; } .hero-glass-cube-left { left:3%; bottom:42%; } .hero-glass-cube-right { right:3%; top:35%; } .hero-glass-orbit { display:none; } }
+@media (prefers-reduced-motion:reduce) { .hero-glass-ring,.hero-glass-cube { animation:none; } .hero-glass-parallax { transition:none; } }
+
 .hero-brand-tickers { position: relative; z-index: 10; width: 100vw; margin-top: 2.5rem; overflow: hidden; }
 .hero-brand-ticker { overflow: hidden; border-block: 1px solid rgba(255,255,255,.14); background: linear-gradient(100deg,rgba(78,5,16,.62),rgba(18,7,10,.8)); }
 .hero-brand-ticker-second { border-top: 0; background: linear-gradient(100deg,rgba(140,8,26,.5),rgba(25,6,11,.82)); }
