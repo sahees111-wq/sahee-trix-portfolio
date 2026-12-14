@@ -45,16 +45,16 @@ export const portfolioProjects: Project[] = [
     heroImage: "/images/Valkyrie Championship Pro Jersey Showcase.png",
     gallery: [
       {
-        url: "https://images.unsplash.com/photo-1546519638-68e109498ffc?q=80&w=1200&auto=format&fit=crop",
-        caption: "Front & Back Sublimation Layout with Micro-mesh Perforation Zones",
+        url: "/images/Valkyrie Championship Pro Jersey Showcase.png",
+        caption: "Valkyrie jersey concept and garment details",
       },
       {
-        url: "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?q=80&w=1200&auto=format&fit=crop",
-        caption: "High-density Silicon Crest & CMYK+Fluorescent Ink Separation",
+        url: "/images/Valkyrie Championship Pro Jersey Showcase.png",
+        caption: "Crest artwork and garment detail concept",
       },
       {
-        url: "https://images.unsplash.com/photo-1517466787929-bc90951d0974?q=80&w=1200&auto=format&fit=crop",
-        caption: "Final Tailored Poly-Spandex Jersey Worn in Arena Finals",
+        url: "/images/Valkyrie Championship Pro Jersey Showcase.png",
+        caption: "Full esports kit concept presentation",
       },
     ],
     services: ["Apparel Design", "Sublimation Prepress", "3D Cloth Mockups", "Factory Tech Pack"],
@@ -85,16 +85,16 @@ export const portfolioProjects: Project[] = [
     year: "CONCEPT",
     tagline: "Ultra-premium matte black packaging with multi-level brass foil stamping and tactile emboss",
     description: "Complete identity, structural carton dieline engineering, and prepress mastery for a premium botanical skincare collection featuring spot UV and hot stamping.",
-    thumbnail: "https://images.unsplash.com/photo-1610245169254-1cfd8bd165bf?q=80&w=1200&auto=format&fit=crop",
-    heroImage: "https://images.unsplash.com/photo-1610245169254-1cfd8bd165bf?q=80&w=1800&auto=format&fit=crop",
+    thumbnail: "/images/portfolio/aurum-packaging.png",
+    heroImage: "/images/portfolio/aurum-packaging.png",
     gallery: [
       {
-        url: "https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?q=80&w=1200&auto=format&fit=crop",
-        caption: "Packaging Unboxing Experience & Foil Calibration",
+        url: "/images/portfolio/aurum-packaging.png",
+        caption: "Botanical skincare packaging concept",
       },
       {
-        url: "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?q=80&w=1200&auto=format&fit=crop",
-        caption: "Prepress Dielines, Creasing Matrix & Registration Target Marks",
+        url: "/images/portfolio/aurum-packaging.png",
+        caption: "Gold botanical artwork and packaging finishes concept",
       },
     ],
     services: ["Packaging Design", "Dieline Engineering", "Hot Foil Stamping Prepress", "Brand Identity"],
@@ -128,12 +128,12 @@ export const portfolioProjects: Project[] = [
     heroImage: "/images/portfolio/nexus-brand.png",
     gallery: [
       {
-        url: "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?q=80&w=1200&auto=format&fit=crop",
-        caption: "Geometric Glyph Construction & Responsive Logo Scaling",
+        url: "/images/portfolio/nexus-brand.png",
+        caption: "Geometric brand identity and digital mockups concept",
       },
       {
-        url: "https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200&auto=format&fit=crop",
-        caption: "Stationery Suite & Industrial Signage Manual",
+        url: "/images/portfolio/nexus-brand.png",
+        caption: "Brand guidelines and stationery concept",
       },
     ],
     services: ["Brand Identity", "Design Systems", "Typography", "Stationery & Prepress"],
@@ -161,12 +161,12 @@ export const portfolioProjects: Project[] = [
     heroImage: "/images/portfolio/hyperdrive-campaign.png",
     gallery: [
       {
-        url: "https://images.unsplash.com/photo-1622543925917-763c34d1a86e?q=80&w=1200&auto=format&fit=crop",
-        caption: "3D Kinetic Can Visuals & Liquid Simulation Compositing",
+        url: "/images/portfolio/hyperdrive-campaign.png",
+        caption: "Energy drink campaign and can visual concept",
       },
       {
-        url: "https://images.unsplash.com/photo-1738278708862-9da0af92f617?q=80&w=1200&auto=format&fit=crop",
-        caption: "Large Format 40ft Highway Billboard Prepress & Color Match",
+        url: "/images/portfolio/hyperdrive-campaign.png",
+        caption: "Billboard and social campaign mockups",
       },
     ],
     services: ["Campaign Strategy", "Large Format Print", "Social Media Graphics", "3D Motion"],
@@ -200,12 +200,12 @@ export const portfolioProjects: Project[] = [
     heroImage: "/images/portfolio/synthvisions-lookbook.png",
     gallery: [
       {
-        url: "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=1200&auto=format&fit=crop",
-        caption: "Bespoke AI Prompt Architecture & Controlled Seed Composition",
+        url: "/images/portfolio/synthvisions-lookbook.png",
+        caption: "AI fashion lookbook concept",
       },
       {
-        url: "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1200&auto=format&fit=crop",
-        caption: "Photoshop Micro-Retouching, Frequency Separation & Grain Grading",
+        url: "/images/portfolio/synthvisions-lookbook.png",
+        caption: "Iridescent garment and editorial visual direction",
       },
     ],
     services: ["AI Art Direction", "Prompt Engineering", "High-End Retouching", "Editorial Layout"],
@@ -233,12 +233,12 @@ export const portfolioProjects: Project[] = [
     heroImage: "/images/portfolio/neon-horizon.png",
     gallery: [
       {
-        url: "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=1200&auto=format&fit=crop",
-        caption: "Lineup Reveal Carousels & Dynamic Typography Motion",
+        url: "/images/portfolio/neon-horizon.png",
+        caption: "Festival social media campaign concept",
       },
       {
-        url: "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?q=80&w=1200&auto=format&fit=crop",
-        caption: "VIP Holographic Passes & Lanyard Sublimation Artwork",
+        url: "/images/portfolio/neon-horizon.png",
+        caption: "Festival stage and promotional poster mockups",
       },
     ],
     services: ["Social Media Kit", "Motion Graphics", "Lineup Art Direction", "Event Print Collateral"],
@@ -266,12 +266,12 @@ export const portfolioProjects: Project[] = [
     heroImage: "/images/portfolio/cricket-match-kit.png",
     gallery: [
       {
-        url: "https://images.unsplash.com/photo-1531415074968-036ba1b575da?q=80&w=1200&auto=format&fit=crop",
-        caption: "Matchday Full Kit & Gradient Halftone Transition",
+        url: "/images/portfolio/cricket-match-kit.png",
+        caption: "Cricket match kit design concept",
       },
       {
-        url: "https://images.unsplash.com/photo-1546519638-68e109498ffc?q=80&w=1200&auto=format&fit=crop",
-        caption: "DTF 3D Silicone Team Crest Transfer & Gold Trim",
+        url: "/images/portfolio/cricket-match-kit.png",
+        caption: "Navy and gold garment details concept",
       },
     ],
     services: ["Sportswear Design", "Sublimation Prepress", "DTF Application", "Apparel Production"],
