@@ -262,8 +262,8 @@ export const portfolioProjects: Project[] = [
     year: "CONCEPT",
     tagline: "Professional cricket match jersey, training kit & supporter apparel",
     description: "Comprehensive apparel design from initial sketch through to factory dye-sublimation manufacturing and DTF silicone badge transfers for a premier cricket franchise.",
-    thumbnail: "https://images.unsplash.com/photo-1531415074968-036ba1b575da?q=80&w=1200&auto=format&fit=crop",
-    heroImage: "https://images.unsplash.com/photo-1531415074968-036ba1b575da?q=80&w=1800&auto=format&fit=crop",
+    thumbnail: "/images/portfolio/cricket-match-kit.png",
+    heroImage: "/images/portfolio/cricket-match-kit.png",
     gallery: [
       {
         url: "https://images.unsplash.com/photo-1531415074968-036ba1b575da?q=80&w=1200&auto=format&fit=crop",
@@ -301,8 +301,8 @@ export const portfolioProjects: Project[] = [
     year: "CONCEPT",
     tagline: "Swiss-bound editorial portfolio with spot varnishes, Japanese paper and CMYK+Silver metallic inks",
     description: "High-end hardcover corporate architectural monograph featuring multi-fold pull-outs, layflat binding, and rigorous prepress color management.",
-    thumbnail: "https://images.unsplash.com/photo-1544816155-12df9643f363?q=80&w=1200&auto=format&fit=crop",
-    heroImage: "https://images.unsplash.com/photo-1544816155-12df9643f363?q=80&w=1800&auto=format&fit=crop",
+    thumbnail: "/images/portfolio/architectural-print.png",
+    heroImage: "/images/portfolio/architectural-print.png",
     gallery: [
       {
         url: "https://images.unsplash.com/photo-1544816155-12df9643f363?q=80&w=1200&auto=format&fit=crop",
