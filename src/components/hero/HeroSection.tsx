@@ -87,7 +87,7 @@ export function HeroSection() {
 
       <div className="relative z-10 w-full max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center min-h-[calc(100vh-140px)]">
         {/* LEFT COLUMN: Clean Full Name & Editorial Typography (No Overlap) */}
-        <div className="order-1 lg:col-span-4 xl:col-span-4 flex flex-col items-center lg:items-start justify-center text-center lg:text-left space-y-6 sm:space-y-7 z-10 pr-0 lg:pr-2">
+        <div className="order-1 lg:col-span-3 flex flex-col items-center lg:items-start justify-center text-center lg:text-left space-y-6 sm:space-y-7 z-10 pr-0 lg:pr-2">
           {/* Top Brand Pill with Star Icon */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -146,7 +146,7 @@ export function HeroSection() {
         </div>
 
         {/* RIGHT COLUMN: Creative Positioning, Experience & Actions */}
-        <div className="order-3 lg:col-span-4 xl:col-span-4 flex flex-col items-center lg:items-start justify-center text-center lg:text-left space-y-6 sm:space-y-7 z-10 pl-0 lg:pl-2">
+        <div className="order-3 lg:col-span-3 flex flex-col items-center lg:items-start justify-center text-center lg:text-left space-y-6 sm:space-y-7 z-10 pl-0 lg:pl-2">
 
           {/* Animated Role Badge Pill */}
           <motion.div
@@ -246,7 +246,7 @@ export function HeroSection() {
         </div>
 
         {/* CENTER COLUMN: Official Studio Portrait */}
-        <div className="order-2 lg:order-2 lg:col-span-4 xl:col-span-4 flex items-center justify-center relative">
+        <div className="order-2 lg:order-2 lg:col-span-6 flex items-center justify-center relative">
           <motion.div
             initial={{ opacity: 0, scale: 0.9, y: 30 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
@@ -259,7 +259,7 @@ export function HeroSection() {
               transformPerspective: 1000,
               transformStyle: "preserve-3d",
             }}
-            className="hero-portrait-tilt saheetrix-animated-frame saheetrix-fast-pulse fx-neon-border relative mx-auto lg:ml-auto w-full max-w-[340px] sm:max-w-[380px] lg:max-w-[360px] xl:max-w-[390px] rounded-3xl p-1.5 bg-gradient-to-b from-red-500 via-red-900 to-red-950 shadow-[0_0_50px_rgba(229,9,20,0.45)] backdrop-blur-xl group ml-auto flex flex-col"
+            className="hero-portrait-tilt saheetrix-animated-frame saheetrix-fast-pulse fx-neon-border relative mx-auto w-full max-w-[720px] rounded-3xl p-1.5 bg-gradient-to-b from-red-500 via-red-900 to-red-950 shadow-[0_0_50px_rgba(229,9,20,0.45)] backdrop-blur-xl group flex flex-col"
           >
             {/* Glowing Red Backdrop */}
             <div className="absolute -inset-2 rounded-3xl bg-gradient-to-tr from-red-600/60 via-rose-600/40 to-red-900/50 blur-2xl opacity-80 group-hover:opacity-100 transition-opacity duration-700 pointer-events-none" />
@@ -272,18 +272,18 @@ export function HeroSection() {
               </div>
 
               {/* Unobstructed Photo Viewport - 100% Face, Head, Neck, and Shoulders Fully Visible */}
-              <div className="relative w-full aspect-[4/4.6] overflow-hidden bg-[#0a0a0f]">
+              <div className="relative w-full aspect-[1.87/1] overflow-hidden bg-[radial-gradient(ellipse_at_center,#350914,#08080c_75%)]">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="/images/sahee-cartoon-v1.png"
-                  alt="Cartoon-style portrait of Tharmaraja Saheevan of SAHEETRIX"
-                  width={780}
+                  src="/images/sahee-creative-cutout.png"
+                  alt="AI-generated creative portrait of Tharmaraja Saheevan with design and AI tools"
+                  width={1752}
                   height={897}
-                  sizes="(max-width: 1024px) 88vw, 390px"
+                  sizes="(max-width: 1024px) 90vw, 720px"
                   loading="eager"
                   fetchPriority="high"
                   decoding="async"
-                  className="w-full h-full object-cover object-[50%_50%] filter contrast-105 brightness-100 group-hover:scale-105 transition-transform duration-700"
+                  className="w-full h-full object-contain object-center filter contrast-105 brightness-100 group-hover:scale-[1.02] transition-transform duration-700"
                 />
                 {/* Subtle rim shadow along bottom edge only */}
                 <div className="absolute inset-x-0 bottom-0 h-10 bg-gradient-to-t from-[#060608] to-transparent pointer-events-none" />
