@@ -5,8 +5,8 @@
 /* Translucent dimensional accents stay behind the hero content. */
 .hero-glass-field { position:absolute; inset:0; z-index:3; overflow:hidden; pointer-events:none; perspective:900px; }
 .hero-glass-parallax { position:absolute; inset:0; transform:translate3d(var(--hero-pointer-x,0px),calc(var(--hero-pointer-y,0px) + var(--hero-scroll-depth,0px)),0); transition:transform .8s cubic-bezier(.2,.7,.2,1); }
-.hero-universe-system { position:absolute; aspect-ratio:1; opacity:.58; }
-.hero-universe-rotor { position:absolute; inset:0; border:1px solid rgba(255,77,91,.38); border-radius:50%; box-shadow:inset 0 0 25px rgba(255,35,50,.06),0 0 20px rgba(255,35,50,.06); animation:hero-universe-spin 24s linear infinite; }
+.hero-universe-system { position:absolute; aspect-ratio:1; opacity:.58; animation:hero-universe-drift 9s ease-in-out infinite alternate; }
+.hero-universe-rotor { position:absolute; inset:0; border:1px solid rgba(255,77,91,.38); border-radius:50%; box-shadow:inset 0 0 25px rgba(255,35,50,.06),0 0 20px rgba(255,35,50,.06); animation:hero-universe-spin var(--orbit-duration,24s) linear infinite; }
 .hero-universe-rotor::before,.hero-universe-rotor::after { content:""; position:absolute; border:1px solid rgba(255,94,105,.22); border-radius:50%; }
 .hero-universe-rotor::before { inset:21%; transform:rotateX(65deg); }
 .hero-universe-rotor::after { inset:35%; transform:rotateY(65deg); }
@@ -14,6 +14,7 @@
 .hero-universe-moon { top:auto; left:auto; bottom:14%; right:17%; width:4px; height:4px; opacity:.8; }
 .hero-universe-core { position:absolute; left:50%; top:50%; width:5px; height:5px; margin:-2px; border-radius:50%; background:#ff4759; box-shadow:0 0 15px #f22; opacity:.7; }
 @keyframes hero-universe-spin { to { transform:rotate(360deg); } }
+@keyframes hero-universe-drift { to { translate: 12px -18px; } }
 .hero-glass-ring { position:absolute; width:clamp(130px,15vw,240px); aspect-ratio:1; border-radius:50%; border:1px solid rgba(255,100,110,.45); box-shadow:inset 0 0 22px rgba(255,39,54,.15),0 0 24px rgba(255,24,40,.12); background:linear-gradient(135deg,rgba(255,110,120,.09),transparent 48%,rgba(210,0,25,.07)); animation:hero-glass-float 9s ease-in-out infinite alternate; }
 .hero-glass-ring::before,.hero-glass-ring::after { content:""; position:absolute; inset:13%; border:1px solid rgba(255,95,105,.24); border-radius:50%; transform:rotateX(68deg) rotateZ(25deg); }
 .hero-glass-ring::after { inset:25%; transform:rotateY(65deg) rotateZ(-30deg); }
@@ -28,7 +29,7 @@
 @keyframes hero-glass-float { to { translate:0 -20px; rotate:12deg; } }
 @keyframes hero-glass-cube-float { to { translate:0 -20px; rotate:20deg; } }
 @media (max-width:767px) { .hero-universe-system { opacity:.32; scale:.7; } .hero-universe-system:nth-child(even) { display:none; } .hero-glass-ring { opacity:.35; width:100px; } .hero-glass-ring-left { top:16%; left:-36px; } .hero-glass-ring-right { right:-40px; bottom:28%; } .hero-glass-cube { width:36px; opacity:.4; } .hero-glass-cube-left { left:3%; bottom:42%; } .hero-glass-cube-right { right:3%; top:35%; } .hero-glass-orbit { display:none; } }
-@media (prefers-reduced-motion:reduce) { .hero-glass-ring,.hero-glass-cube,.hero-universe-rotor { animation:none; } .hero-glass-parallax { transition:none; } }
+@media (prefers-reduced-motion:reduce) { .hero-glass-ring,.hero-glass-cube { animation:none; } .hero-glass-parallax { transition:none; } .hero-universe-system { animation:hero-universe-drift 9s ease-in-out infinite alternate !important; } .hero-universe-rotor { animation-name:hero-universe-spin !important; animation-duration:var(--orbit-duration,24s) !important; animation-timing-function:linear !important; animation-iteration-count:infinite !important; } }
 
 .hero-brand-tickers { position: relative; z-index: 10; width: 100vw; margin-top: 2.5rem; overflow: hidden; }
 .hero-brand-ticker { overflow: hidden; border-block: 1px solid rgba(255,255,255,.14); background: linear-gradient(100deg,rgba(78,5,16,.62),rgba(18,7,10,.8)); }

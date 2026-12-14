@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, type CSSProperties } from "react";
 
 const orbitSystems = [
   [4, 12, 150, -22, 19], [24, 7, 105, 27, 26], [48, 13, 130, -14, 22],
@@ -42,7 +42,7 @@ export function HeroGlassElements() {
   return <div ref={ref} className="hero-glass-field" aria-hidden="true">
     <div className="hero-glass-parallax">
       {orbitSystems.map(([x, y, size, tilt, duration], index) => <div key={index} className="hero-universe-system" style={{ left: `${x}%`, top: `${y}%`, width: size, transform: `translate(-50%, -50%) rotate(${tilt}deg)` }}>
-        <div className="hero-universe-rotor" style={{ animationDuration: `${duration}s`, animationDirection: index % 2 ? "reverse" : "normal", animationDelay: `${-index * 1.3}s` }}><span className="hero-universe-planet" /><span className="hero-universe-moon" /></div>
+        <div className="hero-universe-rotor" style={{ "--orbit-duration": `${duration}s`, animationDirection: index % 2 ? "reverse" : "normal", animationDelay: `${-index * 1.3}s` } as CSSProperties}><span className="hero-universe-planet" /><span className="hero-universe-moon" /></div>
         <span className="hero-universe-core" />
       </div>)}
       <div className="hero-glass-ring hero-glass-ring-left"><i /></div>
