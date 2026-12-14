@@ -85,7 +85,7 @@ export function HeroSection() {
       <HeroGlassElements />
 
 
-      <div className="relative z-10 w-full max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center min-h-[calc(100vh-140px)]">
+      <div className="relative z-10 w-full max-w-[108rem] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-6 xl:gap-8 items-center min-h-[calc(100vh-140px)]">
         {/* LEFT COLUMN: Clean Full Name & Editorial Typography (No Overlap) */}
         <div className="order-1 lg:col-span-3 flex flex-col items-center lg:items-start justify-center text-center lg:text-left space-y-6 sm:space-y-7 z-10 pr-0 lg:pr-2">
           {/* Top Brand Pill with Star Icon */}
@@ -246,7 +246,7 @@ export function HeroSection() {
         </div>
 
         {/* CENTER COLUMN: Official Studio Portrait */}
-        <div className="order-2 lg:order-2 lg:col-span-6 flex items-center justify-center relative">
+        <div className="order-2 lg:order-2 lg:col-span-6 flex items-center justify-center relative w-[calc(100%+2rem)] -mx-4 sm:w-full sm:mx-0 min-w-0">
           <motion.div
             initial={{ opacity: 0, scale: 0.9, y: 30 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
@@ -259,7 +259,7 @@ export function HeroSection() {
               transformPerspective: 1000,
               transformStyle: "preserve-3d",
             }}
-            className="hero-portrait-tilt relative mx-auto w-full max-w-[720px] group flex flex-col items-center"
+            className="hero-portrait-tilt relative mx-auto w-full max-w-[980px] group flex flex-col items-center"
           >
               <div className="relative w-full">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -268,7 +268,7 @@ export function HeroSection() {
                   alt="AI-generated creative portrait of Tharmaraja Saheevan with design and AI tools"
                   width={1752}
                   height={897}
-                  sizes="(max-width: 1024px) 90vw, 720px"
+                  sizes="(max-width: 1023px) 100vw, (max-width: 1728px) 50vw, 900px"
                   loading="eager"
                   fetchPriority="high"
                   decoding="async"
