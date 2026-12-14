@@ -69,7 +69,7 @@ export function HeroSection() {
   };
 
   return (
-    <section className="hero-safe-screen fx-animated-section fx-hero-radiance relative w-full min-h-screen flex items-center justify-center pt-24 pb-16 px-4 sm:px-6 lg:px-12 overflow-hidden bg-[#060608]">
+    <section className="hero-safe-screen fx-animated-section fx-hero-radiance relative w-full min-h-screen flex flex-col items-center justify-center pt-24 pb-16 px-4 sm:px-6 lg:px-12 overflow-hidden bg-[#060608]">
       {/* 3D Canvas Background */}
       {showScene && <HeroScene />}
 
@@ -315,12 +315,18 @@ export function HeroSection() {
         </div>
       </div>
 
+      {/* Opposing continuous brand statements */}
+      <div className="hero-brand-tickers" aria-label="Your Trusted Brand Builder. Building Brands. Creating Impact.">
+        <div className="hero-brand-ticker"><div className="hero-brand-track hero-brand-right" aria-hidden="true">{[0, 1].map((group) => <div className="hero-brand-group" key={group}>{[0, 1, 2, 3].map((item) => <span key={item}>YOUR TRUSTED <em>BRAND BUILDER.</em><b>✦</b></span>)}</div>)}</div></div>
+        <div className="hero-brand-ticker hero-brand-ticker-second"><div className="hero-brand-track hero-brand-left" aria-hidden="true">{[0, 1].map((group) => <div className="hero-brand-group" key={group}>{[0, 1, 2, 3].map((item) => <span key={item}><em>BUILDING BRANDS.</em> CREATING IMPACT.<b>✦</b></span>)}</div>)}</div></div>
+      </div>
+
       {/* Bottom Scroll Indicator */}
       <motion.div
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ duration: 0.8, delay: 1 }}
-        className="absolute bottom-6 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 pointer-events-auto"
+        className="relative mt-8 flex flex-col items-center gap-2 pointer-events-auto"
       >
         <a
           href="#about"

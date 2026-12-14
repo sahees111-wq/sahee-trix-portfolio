@@ -2,6 +2,18 @@
 @tailwind components;
 @tailwind utilities;
 
+.hero-brand-tickers { position: relative; z-index: 10; width: 100vw; margin-top: 2.5rem; overflow: hidden; }
+.hero-brand-ticker { overflow: hidden; border-block: 1px solid rgba(255,255,255,.14); background: linear-gradient(100deg,rgba(78,5,16,.62),rgba(18,7,10,.8)); }
+.hero-brand-ticker-second { border-top: 0; background: linear-gradient(100deg,rgba(140,8,26,.5),rgba(25,6,11,.82)); }
+.hero-brand-track { display: flex; width: max-content; will-change: transform; animation: hero-brand-loop 32s linear infinite; }
+.hero-brand-right { animation-direction: reverse; }
+.hero-brand-group { display: flex; flex: none; }
+.hero-brand-group span { display: inline-flex; align-items: center; gap: .32em; flex: none; padding: .72em 0 .72em 1.8em; color: #fff; white-space: nowrap; font-family: var(--font-syne), sans-serif; font-size: clamp(1.1rem,2.2vw,2.4rem); line-height: 1; font-weight: 800; letter-spacing: -.035em; }
+.hero-brand-group em { color: #ff5365; font-style: normal; }
+.hero-brand-group b { color: #ff5365; font-size: .55em; padding-left: 1.8em; }
+@keyframes hero-brand-loop { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .hero-brand-track { animation: none; } }
+
 /* Fine burgundy texture and glass surfaces throughout the portfolio. */
 body {
   background-image: radial-gradient(rgba(255, 110, 120, .10) .65px, transparent .8px), radial-gradient(ellipse at 25% 20%, #350913, #080609 65%);
