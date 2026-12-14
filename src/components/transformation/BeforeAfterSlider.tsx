@@ -21,11 +21,11 @@ const COMPARISONS: ComparisonItem[] = [
     id: "branding",
     title: "BRAND IDENTITY EVOLUTION",
     category: "Corporate Rebrand & Modernization",
-    beforeLabel: "BEFORE (OUTDATED 2020 IDENTITY)",
-    afterLabel: "AFTER (SAHEE TRIX 3D SYSTEM)",
-    beforeImage: "https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200&auto=format&fit=crop",
-    afterImage: "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?q=80&w=1200&auto=format&fit=crop",
-    description: "Reimagined a legacy corporate identity into a high-octane modular grid system with bespoke geometric typography and 3D kinetic assets.",
+    beforeLabel: "BEFORE (MONOCHROME CONCEPT)",
+    afterLabel: "AFTER (COLOR BRAND CONCEPT)",
+    beforeImage: "/images/portfolio/brand-identity-evolution.png",
+    afterImage: "/images/portfolio/brand-identity-evolution.png",
+    description: "Explore a conceptual brand identity scene transformed from a monochrome treatment into a dimensional red-and-white visual system.",
   },
   {
     id: "campaign",
@@ -50,7 +50,7 @@ const COMPARISONS: ComparisonItem[] = [
 ];
 
 const TRANSFORM_META: Record<string, { source: string; output: string; palette: string; signal: string }> = {
-  branding: { source: "ARCHIVE IDENTITY", output: "3D BRAND SYSTEM", palette: "RGB + HEX", signal: "MODULAR GRID" },
+  branding: { source: "MONOCHROME CONCEPT", output: "COLOR BRAND CONCEPT", palette: "RGB + HEX", signal: "MODULAR GRID" },
   campaign: { source: "RAW CONCEPT", output: "8K KEY VISUAL", palette: "RGB + CMYK", signal: "COLOR GRADE" },
   apparel: { source: "VECTOR MASTER", output: "FABRIC PRODUCT", palette: "CMYK + SPOT", signal: "PRESS READY" },
 };
