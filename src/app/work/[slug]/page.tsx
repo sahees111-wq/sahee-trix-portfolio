@@ -9,9 +9,9 @@ import { optimizeImageUrl } from "@/lib/imageOptimization";
 const siteUrl = "https://saheetrix.com";
 
 type CaseStudyPageProps = {
-  params: {
+  params: Promise<{
     slug: string;
-  };
+  }>;
 };
 
 export const dynamicParams = false;
@@ -20,8 +20,9 @@ export function generateStaticParams() {
   return portfolioProjects.map((project) => ({ slug: project.slug }));
 }
 
-export function generateMetadata({ params }: CaseStudyPageProps): Metadata {
-  const project = portfolioProjects.find((item) => item.slug === params.slug);
+export async function generateMetadata({ params }: CaseStudyPageProps): Promise<Metadata> {
+  const { slug } = await params;
+  const project = portfolioProjects.find((item) => item.slug === slug);
 
   if (!project) return {};
 
@@ -48,8 +49,9 @@ export function generateMetadata({ params }: CaseStudyPageProps): Metadata {
   };
 }
 
-export default function CaseStudyPage({ params }: CaseStudyPageProps) {
-  const project = portfolioProjects.find((item) => item.slug === params.slug);
+export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
+  const { slug } = await params;
+  const project = portfolioProjects.find((item) => item.slug === slug);
 
   if (!project) notFound();
 
@@ -91,7 +93,7 @@ export default function CaseStudyPage({ params }: CaseStudyPageProps) {
     <main className="min-h-screen bg-[#08080a] text-zinc-100">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
       />
 
       <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-12">

@@ -22,12 +22,12 @@ import { PayPalHostedButton } from "@/components/payment/PayPalHostedButton";
 
 const normalizeUserText = (value: string, maxLength = 800) =>
   value
-    .replace(/[\\u0000-\\u001F\\u007F]/g, " ")
-    .replace(/\\s+/g, " ")
+    .replace(/[\u0000-\u001F\u007F]/g, " ")
+    .replace(/\s+/g, " ")
     .trim()
     .slice(0, maxLength);
 
-const isValidEmail = (value: string) => /^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(value);
+const isValidEmail = (value: string) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
 
 export function ContactSection() {
   const [formData, setFormData] = useState({

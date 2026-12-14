@@ -1,6 +1,8 @@
 import type { MetadataRoute } from "next";
 import { portfolioProjects } from "@/data/portfolioData";
 
+export const dynamic = "force-static";
+
 const siteUrl = "https://saheetrix.com";
 
 export default function sitemap(): MetadataRoute.Sitemap {
