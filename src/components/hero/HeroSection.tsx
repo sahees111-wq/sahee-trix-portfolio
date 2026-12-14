@@ -266,10 +266,10 @@ export function HeroSection() {
                 <div className="portrait-head-orbit" aria-hidden="true"><span /></div>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="/images/sahee-creative-cutout.png"
+                  src="/images/sahee-creative-full-body.png"
                   alt="AI-generated creative portrait of Tharmaraja Saheevan with design and AI tools"
-                  width={1752}
-                  height={897}
+                  width={1101}
+                  height={1428}
                   sizes="(max-width: 1023px) 100vw, (max-width: 1728px) 50vw, 900px"
                   loading="eager"
                   fetchPriority="high"
