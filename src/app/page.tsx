@@ -93,10 +93,6 @@ export default function Home() {
       {/* 01. 3D Cinematic Hero */}
       <HeroSection />
 
-      {/* Original moving capabilities and AI tools, directly below the hero. */}
-      <ClientMarquee />
-      <AIModelsMarquee />
-
       {/* 02. About & Creative Philosophy */}
       <AboutSection />
 
@@ -126,6 +122,10 @@ export default function Home() {
 
       {/* 10. Experience Timeline */}
       <ExperienceTimeline />
+
+      {/* Creative capabilities and AI tools */}
+      <ClientMarquee />
+      <AIModelsMarquee />
 
       {/* 12. Oversized Editorial Testimonials */}
       <TestimonialSection />
