@@ -259,20 +259,9 @@ export function HeroSection() {
               transformPerspective: 1000,
               transformStyle: "preserve-3d",
             }}
-            className="hero-portrait-tilt saheetrix-animated-frame saheetrix-fast-pulse fx-neon-border relative mx-auto w-full max-w-[720px] rounded-3xl p-1.5 bg-gradient-to-b from-red-500 via-red-900 to-red-950 shadow-[0_0_50px_rgba(229,9,20,0.45)] backdrop-blur-xl group flex flex-col"
+            className="hero-portrait-tilt relative mx-auto w-full max-w-[720px] group flex flex-col items-center"
           >
-            {/* Glowing Red Backdrop */}
-            <div className="absolute -inset-2 rounded-3xl bg-gradient-to-tr from-red-600/60 via-rose-600/40 to-red-900/50 blur-2xl opacity-80 group-hover:opacity-100 transition-opacity duration-700 pointer-events-none" />
-
-            <div className="relative w-full rounded-[20px] overflow-hidden bg-[#060608] border border-red-500/40 flex flex-col">
-              {/* Top Registration Badge */}
-              <div className="absolute top-3.5 right-3.5 z-20 flex items-center gap-1.5 opacity-90 font-mono text-[10px] text-red-400 bg-black/70 px-2.5 py-1 rounded-full border border-red-500/40 backdrop-blur-sm shadow-md">
-                <span className="registration-mark-red inline-block" />
-                <span>SAHEETRIX // PORTFOLIO</span>
-              </div>
-
-              {/* Unobstructed Photo Viewport - 100% Face, Head, Neck, and Shoulders Fully Visible */}
-              <div className="relative w-full aspect-[1.87/1] overflow-hidden bg-[radial-gradient(ellipse_at_center,#350914,#08080c_75%)]">
+              <div className="relative w-full">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src="/images/sahee-creative-cutout.png"
@@ -283,38 +272,9 @@ export function HeroSection() {
                   loading="eager"
                   fetchPriority="high"
                   decoding="async"
-                  className="w-full h-full object-contain object-center filter contrast-105 brightness-100 group-hover:scale-[1.02] transition-transform duration-700"
+                  className="block w-full h-auto object-contain drop-shadow-[0_18px_38px_rgba(255,26,38,0.18)] group-hover:scale-[1.02] transition-transform duration-700"
                 />
-                {/* Subtle rim shadow along bottom edge only */}
-                <div className="absolute inset-x-0 bottom-0 h-10 bg-gradient-to-t from-[#060608] to-transparent pointer-events-none" />
               </div>
-
-              {/* ID Card Tray Placed CLEANLY BENEATH the Photo (Zero Face Overlap) */}
-              <div className="relative z-10 p-4 bg-[#0a0a0e] border-t border-red-500/30 space-y-2.5">
-                <div className="flex items-center justify-between">
-                  <div className="flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-red-500 animate-pulse" />
-                    <span className="font-mono text-[10px] uppercase text-red-300 font-bold tracking-wider">
-                      OPEN TO SELECTED PROJECTS
-                    </span>
-                  </div>
-                  <span className="font-mono text-[10px] text-zinc-400 font-medium">SRI LANKA</span>
-                </div>
-
-                <div className="flex items-baseline justify-between pt-0.5">
-                  <div>
-                    <h3 className="font-display font-extrabold text-lg text-white leading-tight">Tharmaraja Saheevan</h3>
-                    <p className="font-mono text-[11px] text-red-400 font-semibold mt-0.5">Designer &amp; Developer</p>
-                  </div>
-                  <div className="text-right">
-                    <span className="font-mono font-black text-sm text-white">SAHEETRIX</span>
-                  </div>
-                </div>
-
-                {/* Red Gradient Bar */}
-                <div className="h-1.5 w-full rounded-full bg-gradient-to-r from-red-600 via-rose-500 to-amber-400 mt-2" />
-              </div>
-            </div>
           </motion.div>
         </div>
       </div>
