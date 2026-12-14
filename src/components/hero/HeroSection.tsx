@@ -275,8 +275,8 @@ export function HeroSection() {
               <div className="relative w-full aspect-[4/4.6] overflow-hidden bg-[#0a0a0f]">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="/images/sahee-portrait.jpg"
-                  alt="Tharmaraja Saheevan of SAHEETRIX — graphic designer and web developer"
+                  src="/images/sahee-cartoon-v1.png"
+                  alt="Cartoon-style portrait of Tharmaraja Saheevan of SAHEETRIX"
                   width={780}
                   height={897}
                   sizes="(max-width: 1024px) 88vw, 390px"
