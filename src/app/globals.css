@@ -13,6 +13,11 @@
 .hero-brand-group b { color: #ff5365; font-size: .55em; padding-left: 1.8em; }
 @keyframes hero-brand-loop { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 @media (prefers-reduced-motion: reduce) { .hero-brand-track { animation: none; } }
+.hero-ticker-toggle { display: block; margin: .6rem auto 0; padding: .55rem 1rem; border: 1px solid rgba(255,100,110,.55); border-radius: 999px; color: white; background: #240b10; font-size: .75rem; }
+@media (prefers-reduced-motion: reduce) {
+  .hero-brand-motion-enabled .hero-brand-track { animation: hero-brand-loop 32s linear infinite !important; animation-duration: 32s !important; animation-iteration-count: infinite !important; }
+  .hero-brand-motion-enabled .hero-brand-right { animation-direction: reverse !important; }
+}
 
 /* Fine burgundy texture and glass surfaces throughout the portfolio. */
 body {
