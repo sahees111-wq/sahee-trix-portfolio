@@ -87,13 +87,13 @@ export function HeroSection() {
 
       <div className="relative z-10 w-full max-w-[108rem] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-6 xl:gap-8 items-center min-h-[calc(100vh-140px)]">
         {/* LEFT COLUMN: Clean Full Name & Editorial Typography (No Overlap) */}
-        <div className="order-1 lg:col-span-3 flex flex-col items-center lg:items-start justify-center text-center lg:text-left space-y-6 sm:space-y-7 z-10 pr-0 lg:pr-2">
+        <div className="order-1 lg:col-span-3 min-w-0 flex flex-col items-center lg:items-start justify-center text-center lg:text-left space-y-6 sm:space-y-7 z-10 pr-0 lg:pr-2">
           {/* Top Brand Pill with Star Icon */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.2 }}
-            className="inline-flex max-w-full flex-wrap items-center justify-center gap-2 sm:gap-3 px-3 sm:px-4 py-2 rounded-full border border-red-500/40 bg-red-950/40 backdrop-blur-md self-center lg:self-start shadow-[0_0_20px_rgba(229,9,20,0.25)]"
+            className="inline-flex max-w-full items-center justify-center gap-2 sm:gap-3 px-3 sm:px-4 py-2 rounded-full border border-red-500/40 bg-red-950/40 backdrop-blur-md self-center lg:self-start shadow-[0_0_20px_rgba(229,9,20,0.25)]"
           >
             <img
               src="/images/saheetrix-logo-final.png"
@@ -124,7 +124,7 @@ export function HeroSection() {
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.4 }}
-              className="font-display font-black tracking-tight leading-[0.95] text-4xl sm:text-5xl md:text-6xl lg:text-5xl xl:text-6xl"
+              className="font-display font-black tracking-tight leading-[0.95] text-4xl sm:text-5xl md:text-6xl lg:text-[clamp(1.55rem,2.7vw,3.75rem)]"
             >
               <span className="block text-white drop-shadow-[0_4px_10px_rgba(0,0,0,0.8)]">
                 IDEAS INTO
@@ -132,7 +132,7 @@ export function HeroSection() {
               <span className="block bg-gradient-to-r from-red-500 via-rose-400 to-white bg-clip-text text-transparent glow-red mt-1">
                 VISUALS.
               </span>
-              <span className="block text-white drop-shadow-[0_4px_10px_rgba(0,0,0,0.8)] mt-2">
+              <span className="block lg:whitespace-nowrap text-white drop-shadow-[0_4px_10px_rgba(0,0,0,0.8)] mt-2">
                 VISIONS INTO
               </span>
               <span className="block bg-gradient-to-r from-red-500 via-rose-400 to-white bg-clip-text text-transparent glow-red mt-1">
@@ -146,16 +146,16 @@ export function HeroSection() {
         </div>
 
         {/* RIGHT COLUMN: Creative Positioning, Experience & Actions */}
-        <div className="order-3 lg:col-span-3 flex flex-col items-center lg:items-start justify-center text-center lg:text-left space-y-6 sm:space-y-7 z-10 pl-0 lg:pl-2">
+        <div className="order-3 lg:col-span-3 min-w-0 flex flex-col items-center lg:items-start justify-center text-center lg:text-left space-y-6 sm:space-y-7 z-10 pl-0 lg:pl-2">
 
           {/* Animated Role Badge Pill */}
           <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.6, delay: 0.5 }}
-            className="flex items-center justify-center lg:justify-start gap-3"
+            className="flex flex-col items-center lg:items-start gap-2 w-full"
           >
-            <div className="h-9 sm:h-10 px-4 sm:px-5 rounded-xl bg-red-950/60 border border-red-500/50 flex items-center shadow-[0_0_20px_rgba(229,9,20,0.3)] backdrop-blur-md">
+            <div className="min-h-10 max-w-full px-4 sm:px-5 py-2 rounded-xl bg-red-950/60 border border-red-500/50 flex items-center shadow-[0_0_20px_rgba(229,9,20,0.3)] backdrop-blur-md">
               <motion.span
                 key={currentRoleIndex}
                 initial={{ opacity: 0, y: 10 }}
@@ -167,7 +167,7 @@ export function HeroSection() {
                 {siteConfig.primaryRoles[currentRoleIndex]}
               </motion.span>
             </div>
-            <span className="text-red-400 font-mono text-xs font-bold hidden sm:inline-block">
+            <span className="text-red-400 font-mono text-xs font-bold whitespace-nowrap hidden sm:inline-block">
               // NO: +94 75 473 9447
             </span>
           </motion.div>
