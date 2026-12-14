@@ -259,9 +259,11 @@ export function HeroSection() {
               transformPerspective: 1000,
               transformStyle: "preserve-3d",
             }}
-            className="hero-portrait-tilt relative mx-auto w-full max-w-[980px] group flex flex-col items-center"
+            className="hero-portrait-tilt relative mx-auto w-full lg:w-[120%] lg:max-w-none shrink-0 group flex flex-col items-center"
           >
               <div className="relative w-full">
+                <div className="portrait-universe" aria-hidden="true"><span /><span /><span /></div>
+                <div className="portrait-head-orbit" aria-hidden="true"><span /></div>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src="/images/sahee-creative-cutout.png"
@@ -272,7 +274,7 @@ export function HeroSection() {
                   loading="eager"
                   fetchPriority="high"
                   decoding="async"
-                  className="block w-full h-auto object-contain drop-shadow-[0_18px_38px_rgba(255,26,38,0.18)] group-hover:scale-[1.02] transition-transform duration-700"
+                  className="relative block w-full h-auto object-contain drop-shadow-[0_18px_38px_rgba(255,26,38,0.18)] group-hover:scale-[1.02] transition-transform duration-700"
                 />
               </div>
           </motion.div>

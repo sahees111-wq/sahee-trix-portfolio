@@ -619,6 +619,17 @@ body {
 }
 
 
+.portrait-universe, .portrait-head-orbit { position: absolute; pointer-events: none; left: 50%; top: 45%; aspect-ratio: 1; border-radius: 50%; }
+.portrait-universe { width: 78%; transform: translate(-50%, -50%); background: radial-gradient(circle, rgba(245,25,48,.12), transparent 68%); }
+.portrait-universe span, .portrait-head-orbit span { position: absolute; inset: 8%; border: 1px solid rgba(255,65,83,.38); border-radius: 50%; box-shadow: 0 0 18px rgba(255,30,60,.12); animation: portrait-orbit 20s linear infinite; }
+.portrait-universe span:nth-child(2) { inset: 18%; border-style: dashed; animation-duration: 15s; animation-direction: reverse; }
+.portrait-universe span:nth-child(3) { inset: 0; border-color: rgba(255,100,115,.18); animation-duration: 30s; }
+.portrait-universe span::after, .portrait-head-orbit span::after { content: ''; position: absolute; top: 12%; left: 18%; width: 7px; height: 7px; border-radius: 50%; background: #ff6b78; box-shadow: 0 0 12px 4px rgba(255,45,70,.65); }
+.portrait-head-orbit { width: 22%; top: 23%; transform: translate(-50%, -50%); }
+.portrait-head-orbit span { inset: 0; border-style: dotted; animation-duration: 9s; }
+@keyframes portrait-orbit { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .portrait-universe span, .portrait-head-orbit span { animation: none; } }
+
 .hero-portrait-tilt {
   transform-style: preserve-3d;
   will-change: transform;
