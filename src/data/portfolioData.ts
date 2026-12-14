@@ -301,15 +301,15 @@ export const portfolioProjects: Project[] = [
     year: "CONCEPT",
     tagline: "Swiss-bound editorial portfolio with spot varnishes, Japanese paper and CMYK+Silver metallic inks",
     description: "High-end hardcover corporate architectural monograph featuring multi-fold pull-outs, layflat binding, and rigorous prepress color management.",
-    thumbnail: "/images/portfolio/architectural-print.png",
-    heroImage: "/images/portfolio/architectural-print.png",
+    thumbnail: "/images/portfolio/chroma-color.png",
+    heroImage: "/images/portfolio/chroma-color.png",
     gallery: [
       {
-        url: "https://images.unsplash.com/photo-1544816155-12df9643f363?q=80&w=1200&auto=format&fit=crop",
+        url: "/images/portfolio/chroma-spread.png",
         caption: "Layflat Swiss Binding & Spot UV Architectural Highlights",
       },
       {
-        url: "https://images.unsplash.com/photo-1495446815901-a7297e633e8d?q=80&w=1200&auto=format&fit=crop",
+        url: "/images/portfolio/chroma-finish.png",
         caption: "Pantone 877C Metallic Silver Ink on Uncoated Cotton Stock",
       },
     ],

@@ -15,20 +15,11 @@ const HeroScene = dynamic(
 export function HeroSection() {
   const [currentRoleIndex, setCurrentRoleIndex] = useState(0);
   const [showScene, setShowScene] = useState(false);
-  const [reducedMotion, setReducedMotion] = useState(false);
-  const [tickerMotion, setTickerMotion] = useState(false);
   const portraitTiltX = useMotionValue(0);
   const portraitTiltY = useMotionValue(0);
   const smoothTiltX = useSpring(portraitTiltX, { stiffness: 180, damping: 22, mass: 0.65 });
   const smoothTiltY = useSpring(portraitTiltY, { stiffness: 180, damping: 22, mass: 0.65 });
 
-  useEffect(() => {
-    const media = window.matchMedia("(prefers-reduced-motion: reduce)");
-    const update = () => setReducedMotion(media.matches);
-    update();
-    media.addEventListener("change", update);
-    return () => media.removeEventListener("change", update);
-  }, []);
 
   useEffect(() => {
     const interval = setInterval(() => {
@@ -326,10 +317,9 @@ export function HeroSection() {
       </div>
 
       {/* Opposing continuous brand statements */}
-      <div className={`hero-brand-tickers ${tickerMotion ? "hero-brand-motion-enabled" : ""}`} aria-label="Your Trusted Brand Builder. Building Brands. Creating Impact.">
+      <div className="hero-brand-tickers hero-brand-motion-enabled" aria-label="Your Trusted Brand Builder. Building Brands. Creating Impact.">
         <div className="hero-brand-ticker"><div className="hero-brand-track hero-brand-right" aria-hidden="true">{[0, 1].map((group) => <div className="hero-brand-group" key={group}>{[0, 1, 2, 3].map((item) => <span key={item}>YOUR TRUSTED <em>BRAND BUILDER.</em><b>✦</b></span>)}</div>)}</div></div>
         <div className="hero-brand-ticker hero-brand-ticker-second"><div className="hero-brand-track hero-brand-left" aria-hidden="true">{[0, 1].map((group) => <div className="hero-brand-group" key={group}>{[0, 1, 2, 3].map((item) => <span key={item}><em>BUILDING BRANDS.</em> CREATING IMPACT.<b>✦</b></span>)}</div>)}</div></div>
-        {reducedMotion && <button type="button" className="hero-ticker-toggle" onClick={() => setTickerMotion((enabled) => !enabled)} aria-pressed={tickerMotion}>{tickerMotion ? "Pause moving text" : "Play moving text"}</button>}
       </div>
 
       {/* Bottom Scroll Indicator */}
