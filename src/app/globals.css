@@ -165,6 +165,14 @@ body {
 }
 
 /* Glassmorphism helpers with Red Tint options */
+/* Shared hero motif, painted behind content on every page and section. */
+body main, body main section, body footer {
+  background-color: #100709;
+  background-image: radial-gradient(rgba(255,26,38,.108) 1px, transparent 1px), url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='%23ff1a26' fill-opacity='.072' d='M29 25h2v4h4v2h-4v4h-2v-4h-4v-2h4v-4z'/%3E%3C/svg%3E"), radial-gradient(ellipse at 50% 45%, #300b11, #100709 75%) !important;
+  background-size: 20px 20px, 60px 60px, 100% 100% !important;
+  background-position: 0 0 !important;
+}
+
 .glass-panel {
   background: rgba(14, 14, 18, 0.7);
   backdrop-filter: blur(16px);

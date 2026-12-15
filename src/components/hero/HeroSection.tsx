@@ -76,7 +76,7 @@ export function HeroSection() {
       {showScene && <HeroScene />}
 
       {/* Signature '+' Pattern Overlay from SAHEETRIX Flyer */}
-      <div className="absolute inset-0 bg-plus-pattern pointer-events-none opacity-60 z-[2]" />
+
 
       {/* Large Crimson Radial Spotlight in Background */}
       <div className="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[900px] h-[600px] bg-red-600/[0.18] rounded-full blur-[180px] pointer-events-none z-[1]" />
@@ -85,15 +85,15 @@ export function HeroSection() {
       <HeroGlassElements />
 
 
-      <div className="relative z-10 w-full max-w-[108rem] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-6 xl:gap-8 items-center min-h-[calc(100vh-140px)]">
+      <div className="relative z-10 w-full max-w-[108rem] mx-auto grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.35fr)_minmax(0,1fr)] gap-8 lg:gap-8 xl:gap-12 items-center min-h-[calc(100vh-140px)]">
         {/* LEFT COLUMN: Clean Full Name & Editorial Typography (No Overlap) */}
-        <div className="order-1 lg:col-span-3 min-w-0 flex flex-col items-center lg:items-start justify-center text-center lg:text-left space-y-6 sm:space-y-7 z-10 pr-0 lg:pr-2">
+        <div className="order-1 min-w-0 flex flex-col items-center justify-center text-center space-y-6 sm:space-y-7 z-10">
           {/* Top Brand Pill with Star Icon */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.2 }}
-            className="inline-flex max-w-full items-center justify-center gap-2 sm:gap-3 px-3 sm:px-4 py-2 rounded-full border border-red-500/40 bg-red-950/40 backdrop-blur-md self-center lg:self-start shadow-[0_0_20px_rgba(229,9,20,0.25)]"
+            className="inline-flex max-w-full items-center justify-center gap-2 sm:gap-3 px-3 sm:px-4 py-2 rounded-full border border-red-500/40 bg-red-950/40 backdrop-blur-md self-center shadow-[0_0_20px_rgba(229,9,20,0.25)]"
           >
             <img
               src="/images/saheetrix-logo-final.png"
@@ -113,7 +113,7 @@ export function HeroSection() {
               initial={{ opacity: 0, x: -20 }}
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.6, delay: 0.3 }}
-              className="w-full font-mono text-xs sm:text-sm uppercase tracking-[0.3em] text-red-500 font-extrabold flex items-center justify-center lg:justify-start gap-2"
+              className="w-full font-mono text-xs sm:text-sm uppercase tracking-[0.3em] text-red-500 font-extrabold flex items-center justify-center gap-2"
             >
               <span className="h-[2px] w-8 sm:w-10 bg-red-500" />
               <span>AKA SAHEETRIX</span>
@@ -146,14 +146,14 @@ export function HeroSection() {
         </div>
 
         {/* RIGHT COLUMN: Creative Positioning, Experience & Actions */}
-        <div className="order-3 lg:col-span-3 min-w-0 flex flex-col items-center lg:items-start justify-center text-center lg:text-left space-y-6 sm:space-y-7 z-10 pl-0 lg:pl-2">
+        <div className="order-3 min-w-0 flex flex-col items-center justify-center text-center space-y-6 sm:space-y-7 z-10">
 
           {/* Animated Role Badge Pill */}
           <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.6, delay: 0.5 }}
-            className="flex flex-col items-center lg:items-start gap-2 w-full"
+            className="flex flex-col items-center gap-2 w-full"
           >
             <div className="min-h-10 max-w-full px-4 sm:px-5 py-2 rounded-xl bg-red-950/60 border border-red-500/50 flex items-center shadow-[0_0_20px_rgba(229,9,20,0.3)] backdrop-blur-md">
               <motion.span
@@ -187,7 +187,7 @@ export function HeroSection() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.6 }}
-            className="border-l-0 lg:border-l-4 border-t-4 lg:border-t-0 border-red-500 px-2 lg:pl-5 py-2 lg:py-1 bg-gradient-to-r from-red-950/20 to-transparent rounded-b-2xl lg:rounded-r-2xl"
+            className="border-t-2 border-red-500/60 px-2 pt-5 pb-2 bg-gradient-to-b from-red-950/20 to-transparent rounded-b-2xl"
           >
             <p className="font-display font-extrabold text-lg sm:text-xl lg:text-2xl text-white tracking-tight leading-snug">
               CREATIVE <span className="text-red-500">DESIGN &amp; DEVELOPMENT</span> FOR{" "}
@@ -205,7 +205,7 @@ export function HeroSection() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.7 }}
-            className="flex w-full flex-wrap items-center justify-center lg:justify-start gap-3 sm:gap-4 pt-1"
+            className="flex w-full flex-wrap items-center justify-center gap-3 sm:gap-4 pt-1"
           >
             <a
               href="/products"
@@ -228,7 +228,7 @@ export function HeroSection() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.7, delay: 0.8 }}
-            className="flex flex-wrap items-center justify-center lg:justify-start gap-5 pt-1 text-[11px] font-mono text-zinc-300"
+            className="flex flex-wrap items-center justify-center gap-5 pt-1 text-[11px] font-mono text-zinc-300"
           >
             <div className="flex items-center gap-1.5">
               <Shirt className="w-3.5 h-3.5 text-red-500" />
@@ -246,7 +246,7 @@ export function HeroSection() {
         </div>
 
         {/* CENTER COLUMN: Official Studio Portrait */}
-        <div className="order-2 lg:order-2 lg:col-span-6 flex items-center justify-center relative w-[calc(100%+2rem)] -mx-4 sm:w-full sm:mx-0 min-w-0">
+        <div className="order-2 lg:order-2 flex items-center justify-center relative w-[calc(100%+2rem)] -mx-4 sm:w-full sm:mx-0 min-w-0">
           <motion.div
             initial={{ opacity: 0, scale: 0.9, y: 30 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
