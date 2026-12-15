@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect } from "react";
 import { motion, useMotionValue, useSpring } from "framer-motion";
-import { ArrowRight, Sparkles, ChevronDown, Layers, Printer, Shirt, MessageCircle, Gamepad2 } from "lucide-react";
+import { ArrowRight, Sparkles, ChevronDown, Layers, Printer, Shirt, MessageCircle, Gamepad2, Code2, Globe2, Package, Laptop, Palette, Smartphone } from "lucide-react";
 import dynamic from "next/dynamic";
 import { siteConfig } from "@/data/siteConfig";
 import { Magnetic } from "@/components/effects/Magnetic";
@@ -264,9 +264,18 @@ export function HeroSection() {
               <div className="relative w-full">
                 <div className="portrait-universe" aria-hidden="true"><span /><span /><span /></div>
                 <div className="portrait-head-orbit" aria-hidden="true"><span /></div>
+                <div className="hero-floating-tools" aria-hidden="true">
+                  <span className="hero-floating-tool">Ps</span><span className="hero-floating-tool">Ai</span>
+                  <span className="hero-floating-tool"><Code2 /></span><span className="hero-floating-tool"><Globe2 /></span>
+                  <span className="hero-floating-tool"><Printer /></span><span className="hero-floating-tool"><Package /></span>
+                  <span className="hero-floating-tool"><Shirt /></span><span className="hero-floating-tool"><Laptop /></span>
+                  <span className="hero-floating-tool"><Palette /></span><span className="hero-floating-tool"><Smartphone /></span>
+                  <span className="hero-floating-tool"><img src="/images/ai-logos/openai.svg" alt="" /></span>
+                  <span className="hero-floating-tool"><img src="/images/ai-logos/gemini-color.svg" alt="" /></span>
+                </div>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="/images/sahee-creative-likeness.png"
+                  src="/images/sahee-hero-solo.png"
                   alt="AI-generated creative portrait of Tharmaraja Saheevan with design and AI tools"
                   width={1101}
                   height={1428}

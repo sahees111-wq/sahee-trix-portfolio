@@ -620,6 +620,18 @@ body {
 }
 
 
+.hero-floating-tools { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+.hero-floating-tool { position: absolute; display: grid; place-items: center; width: clamp(2rem, 4vw, 3.6rem); aspect-ratio: 1; border: 1px solid rgba(255,95,110,.45); border-radius: 24%; color: #ff7785; background: rgba(23,8,15,.8); box-shadow: 0 0 18px rgba(255,30,55,.25); font: 800 clamp(.8rem, 1.6vw, 1.3rem) sans-serif; animation: hero-tool-float 4s ease-in-out infinite alternate; }
+.hero-floating-tool svg, .hero-floating-tool img { width: 55%; height: 55%; object-fit: contain; }
+.hero-floating-tool:nth-child(1) { left: 12%; top: 8%; } .hero-floating-tool:nth-child(2) { right: 12%; top: 9%; animation-delay: -.8s; }
+.hero-floating-tool:nth-child(3) { left: 3%; top: 22%; animation-delay: -1.6s; } .hero-floating-tool:nth-child(4) { right: 3%; top: 24%; animation-delay: -2.4s; }
+.hero-floating-tool:nth-child(5) { left: 15%; top: 36%; animation-delay: -3.2s; } .hero-floating-tool:nth-child(6) { right: 13%; top: 39%; animation-delay: -.4s; }
+.hero-floating-tool:nth-child(7) { left: 2%; top: 50%; animation-delay: -1.2s; } .hero-floating-tool:nth-child(8) { right: 2%; top: 54%; animation-delay: -2s; }
+.hero-floating-tool:nth-child(9) { left: 15%; top: 66%; animation-delay: -2.8s; } .hero-floating-tool:nth-child(10) { right: 15%; top: 69%; animation-delay: -3.6s; }
+.hero-floating-tool:nth-child(11) { left: 5%; top: 81%; animation-delay: -.6s; } .hero-floating-tool:nth-child(12) { right: 6%; top: 83%; animation-delay: -1.8s; }
+@keyframes hero-tool-float { from { transform: translate3d(0,-14px,0) rotate(-9deg); } to { transform: translate3d(12px,18px,0) rotate(10deg); } }
+@media (prefers-reduced-motion: reduce) { .hero-floating-tool { animation: none; } }
+
 .portrait-universe, .portrait-head-orbit { position: absolute; pointer-events: none; left: 50%; top: 23%; aspect-ratio: 1; border-radius: 50%; }
 .portrait-universe { width: 78%; transform: translate(-50%, -50%); background: radial-gradient(circle, rgba(245,25,48,.12), transparent 68%); }
 .portrait-universe span, .portrait-head-orbit span { position: absolute; inset: 8%; border: 1px solid rgba(255,65,83,.38); border-radius: 50%; box-shadow: 0 0 18px rgba(255,30,60,.12); animation: portrait-orbit 10s linear infinite; }
