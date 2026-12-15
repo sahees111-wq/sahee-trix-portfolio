@@ -167,7 +167,6 @@ body {
 /* Glassmorphism helpers with Red Tint options */
 /* Shared hero motif, painted behind every route and its top-level sections. */
 body main,
-body main > div,
 body main > section,
 body main section,
 body footer {
