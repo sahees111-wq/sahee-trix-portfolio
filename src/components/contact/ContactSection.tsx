@@ -171,6 +171,22 @@ export function ContactSection() {
                   </div>
                   <ArrowRight className="w-4 h-4 text-zinc-300 group-hover:translate-x-1 transition-transform" />
                 </a>
+
+                <a
+                  href="https://facebook.com/saheetrix"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center justify-between p-4 rounded-2xl bg-white/5 hover:bg-[#1877f2]/10 border border-white/5 hover:border-[#1877f2]/40 text-zinc-300 hover:text-white transition-all group"
+                >
+                  <div className="flex items-center gap-3">
+                    <Facebook className="w-5 h-5 text-[#72a7ff]" />
+                    <div>
+                      <span className="text-white font-bold block">Facebook Page</span>
+                      <span className="text-zinc-300">facebook.com/saheetrix</span>
+                    </div>
+                  </div>
+                  <ArrowRight className="w-4 h-4 text-zinc-300 group-hover:translate-x-1 transition-transform" />
+                </a>
               </div>
 
               {/* Social Channels */}
