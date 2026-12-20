@@ -1,12 +1,12 @@
 ﻿"use client";
 
-import React, { useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
-import { servicesData, ServiceItem } from "@/data/servicesData";
-import { ArrowUpRight, Check, Sparkles, Layers, Box, Shirt, Printer, Share2, Megaphone, Globe } from "lucide-react";
+import React from "react";
+import { motion, useReducedMotion } from "framer-motion";
+import { servicesData } from "@/data/servicesData";
+import { Sparkles, Layers, Box, Shirt, Printer, Share2, Megaphone, Globe } from "lucide-react";
 
 export function ServicesSection() {
-  const [activeService, setActiveService] = useState<string | null>(servicesData[0].id);
+  const reduceMotion = useReducedMotion();
 
   const getServiceIcon = (id: string) => {
     switch (id) {
@@ -48,20 +48,23 @@ export function ServicesSection() {
         </div>
 
         {/* 9 Services Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div className="services-bento grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 auto-rows-[minmax(260px,auto)] gap-4">
           {servicesData.map((service, index) => {
-            const isHovered = activeService === service.id;
-
             return (
               <motion.div
                 key={service.id}
-                initial={{ opacity: 0, y: 30 }}
+                initial={reduceMotion ? false : { opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
-                transition={{ duration: 0.5, delay: index * 0.05 }}
-                whileHover={{ y: -8, scale: 1.015 }}
-                onMouseEnter={() => setActiveService(service.id)}
-                className="service-card group relative p-6 rounded-2xl glass-panel glass-panel-hover flex flex-col justify-between min-h-[340px] cursor-pointer overflow-hidden transition-all duration-500"
+                transition={{ duration: reduceMotion ? 0 : 0.5, delay: reduceMotion ? 0 : index * 0.05 }}
+                whileHover={reduceMotion ? undefined : { y: -6 }}
+                onPointerMove={(event) => {
+                  if (event.pointerType !== "mouse" || reduceMotion) return;
+                  const rect = event.currentTarget.getBoundingClientRect();
+                  event.currentTarget.style.setProperty("--spot-x", `${event.clientX - rect.left}px`);
+                  event.currentTarget.style.setProperty("--spot-y", `${event.clientY - rect.top}px`);
+                }}
+                className={`service-card service-bento-card group relative p-6 rounded-2xl glass-panel flex flex-col justify-between min-h-[280px] overflow-hidden ${index === 0 || index === 5 ? "lg:col-span-2" : ""}`}
               >
                 {/* Glow backdrop on hover */}
                 <div
@@ -110,7 +113,7 @@ export function ServicesSection() {
 
                   <div className="flex items-center justify-between text-xs font-mono text-zinc-300 group-hover:text-white transition-colors">
                     <span>{service.tools.slice(0, 2).join(" • ")}</span>
-                    <ArrowUpRight className="w-4 h-4 text-[#00e5ff] group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
+                    <span className="h-1.5 w-1.5 rounded-full bg-red-400 shadow-[0_0_12px_rgba(255,40,58,.8)]" aria-hidden="true" />
                   </div>
                 </div>
               </motion.div>

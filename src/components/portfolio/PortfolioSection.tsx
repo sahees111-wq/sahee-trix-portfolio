@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { portfolioProjects, Project } from "@/data/portfolioData";
 import { ArrowUpRight, Sparkles, Filter, Eye } from "lucide-react";
@@ -17,6 +17,33 @@ const CATEGORIES = [
   "MARKETING",
   "AI CREATIVE",
 ] as const;
+
+function PortfolioImage({ project }: { project: Project }) {
+  const [loaded, setLoaded] = useState(false);
+  const imageRef = useRef<HTMLImageElement>(null);
+  useEffect(() => {
+    if (imageRef.current?.complete) setLoaded(true);
+  }, []);
+  return (
+    <div className="site-image-reveal relative w-full aspect-[16/10] overflow-hidden bg-zinc-900">
+      {!loaded && <div className="portfolio-image-skeleton absolute inset-0" aria-hidden="true" />}
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        ref={imageRef}
+        src={optimizeImageUrl(project.heroImage, 1600)}
+        alt={`${project.title} — ${project.services.slice(0, 2).join(" and ")} portfolio case study visual`}
+        loading="lazy"
+        fetchPriority="low"
+        sizes="(max-width: 768px) 100vw, 50vw"
+        decoding="async"
+        onLoad={() => setLoaded(true)}
+        onError={() => setLoaded(true)}
+        className={`w-full h-full ${loaded ? "opacity-100" : "opacity-0"} ${project.slug === "valkyrie-esports-championship-kit" ? "object-contain bg-[#050507] p-2 sm:p-4 group-hover:scale-[1.02]" : "object-cover object-center group-hover:scale-105"} transition-[opacity,transform] duration-700 ease-out`}
+      />
+      <div className="absolute inset-0 bg-gradient-to-t from-[#0c0c10] via-transparent to-black/20 opacity-80 group-hover:opacity-60 transition-opacity" />
+    </div>
+  );
+}
 
 export function PortfolioSection() {
   const [selectedCategory, setSelectedCategory] = useState<string>("ALL");
@@ -95,23 +122,28 @@ export function PortfolioSection() {
                 whileHover={{ y: -8, scale: 1.01 }}
                 transition={{ duration: 0.45, delay: idx * 0.05 }}
                 onClick={() => setActiveModalProject(project)}
+                onKeyDown={(event) => {
+                  if (event.target !== event.currentTarget) return;
+                  if (event.key === "Enter" || event.key === " ") {
+                    event.preventDefault();
+                    setActiveModalProject(project);
+                  }
+                }}
+                onPointerMove={(event) => {
+                  if (event.pointerType !== "mouse") return;
+                  const rect = event.currentTarget.getBoundingClientRect();
+                  event.currentTarget.style.setProperty("--spot-x", `${event.clientX - rect.left}px`);
+                  event.currentTarget.style.setProperty("--spot-y", `${event.clientY - rect.top}px`);
+                }}
+                role="button"
+                tabIndex={0}
+                aria-label={`Explore ${project.title} case study`}
                 
                 className="portfolio-card site-velocity-card group relative w-[86vw] sm:w-[70vw] md:w-auto min-w-[86vw] sm:min-w-[70vw] md:min-w-0 snap-start rounded-3xl overflow-hidden glass-panel border border-white/10 cursor-pointer flex flex-col justify-between"
               >
                 {/* Image Container with Zoom */}
-                <div className="site-image-reveal relative w-full aspect-[16/10] overflow-hidden bg-zinc-900">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
-                    src={optimizeImageUrl(project.heroImage, 1600)}
-                    alt={`${project.title} — ${project.services.slice(0, 2).join(" and ")} portfolio case study visual`}
-                    loading="lazy"
-                    fetchPriority="low"
-                    sizes="(max-width: 768px) 100vw, 50vw"
-                    decoding="async"
-                    className={`w-full h-full ${project.slug === "valkyrie-esports-championship-kit" ? "object-contain bg-[#050507] p-2 sm:p-4 group-hover:scale-[1.02]" : "object-cover object-center group-hover:scale-105"} transition-transform duration-700 ease-out`}
-                  />
-                  {/* Dark gradient overlay */}
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#0c0c10] via-transparent to-black/20 opacity-80 group-hover:opacity-60 transition-opacity" />
+                <div className="relative">
+                  <PortfolioImage project={project} />
 
                   {/* Top Badges */}
                   <div className="absolute top-4 left-4 right-4 flex items-center justify-between">

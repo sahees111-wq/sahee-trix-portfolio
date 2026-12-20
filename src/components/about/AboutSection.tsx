@@ -1,11 +1,14 @@
 ﻿"use client";
 
 import React from "react";
-import { motion } from "framer-motion";
+import { motion, useReducedMotion } from "framer-motion";
 import { siteConfig } from "@/data/siteConfig";
 import { CheckCircle2, Award, Zap, Compass, Cpu, Palette } from "lucide-react";
 
 export function AboutSection() {
+  const reduceMotion = useReducedMotion();
+  const headline = ["DESIGN", "IS", "MORE", "THAN", "WHAT", "YOU", "SEE."];
+  const highlighted = ["IT'S", "WHAT", "YOU", "EXPERIENCE."];
   return (
     <section id="about" className="fx-animated-section fx-spectrum fx-streak relative w-full py-28 px-4 sm:px-6 lg:px-12 bg-[#08080a] border-t border-white/5 overflow-hidden">
       {/* Ambient background glows */}
@@ -23,16 +26,14 @@ export function AboutSection() {
 
         {/* Large Editorial Headline */}
         <motion.h2
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
+          initial={reduceMotion ? false : "hidden"}
+          whileInView="visible"
           viewport={{ once: true, margin: "-100px" }}
-          transition={{ duration: 0.8 }}
+          variants={{ hidden: {}, visible: { transition: { staggerChildren: 0.06 } } }}
           className="font-display font-extrabold text-3xl sm:text-5xl lg:text-6xl text-white tracking-tight leading-[1.08] max-w-5xl"
         >
-          DESIGN IS MORE THAN WHAT YOU SEE.{" "}
-          <span className="bg-gradient-to-r from-[#00e5ff] via-[#8b5cf6] to-[#ec4899] bg-clip-text text-transparent">
-            IT&apos;S WHAT YOU EXPERIENCE.
-          </span>
+          {headline.map((word, index) => <motion.span key={`base-${index}`} className="inline-block mr-[.22em]" variants={{ hidden: { opacity: 0, y: 18, filter: "blur(8px)" }, visible: { opacity: 1, y: 0, filter: "blur(0px)", transition: { duration: .48 } } }}>{word}</motion.span>)}{" "}
+          {highlighted.map((word, index) => <motion.span key={`highlight-${index}`} className="inline-block mr-[.22em] bg-gradient-to-r from-[#00e5ff] via-[#8b5cf6] to-[#ec4899] bg-clip-text text-transparent" variants={{ hidden: { opacity: 0, y: 18, filter: "blur(8px)" }, visible: { opacity: 1, y: 0, filter: "blur(0px)", transition: { duration: .48 } } }}>{word}</motion.span>)}
         </motion.h2>
 
         {/* Content Split */}
