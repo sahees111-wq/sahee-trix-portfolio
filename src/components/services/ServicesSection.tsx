@@ -3,7 +3,7 @@
 import React from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import { servicesData } from "@/data/servicesData";
-import { Sparkles, Layers, Box, Shirt, Printer, Share2, Megaphone, Globe } from "lucide-react";
+import { ArrowUpRight, Sparkles, Layers, Box, Shirt, Printer, Share2, Megaphone, Globe } from "lucide-react";
 
 export function ServicesSection() {
   const reduceMotion = useReducedMotion();
@@ -111,10 +111,10 @@ export function ServicesSection() {
                     ))}
                   </div>
 
-                  <div className="flex items-center justify-between text-xs font-mono text-zinc-300 group-hover:text-white transition-colors">
-                    <span>{service.tools.slice(0, 2).join(" • ")}</span>
-                    <span className="h-1.5 w-1.5 rounded-full bg-red-400 shadow-[0_0_12px_rgba(255,40,58,.8)]" aria-hidden="true" />
-                  </div>
+                  <div className="font-mono text-xs text-zinc-300">{service.tools.slice(0, 2).join(" • ")}</div>
+                  <a href="#contact" aria-label={`Discuss ${service.title} project`} className="site-press-button inline-flex items-center gap-2 rounded-full border border-red-500/35 bg-red-950/20 px-4 py-2 font-mono text-[10px] font-bold uppercase tracking-wider text-red-200 transition-colors hover:bg-red-600 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-red-400">
+                    Discuss this service <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                  </a>
                 </div>
               </motion.div>
             );

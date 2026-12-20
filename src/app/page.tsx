@@ -12,7 +12,6 @@ import { Navbar } from "@/components/navigation/Navbar";
 import { HeroSection } from "@/components/hero/HeroSection";
 import { AboutSection } from "@/components/about/AboutSection";
 import { ServicesSection } from "@/components/services/ServicesSection";
-import { MotionStudioSection } from "@/components/motion/MotionStudioSection";
 import { ProcessFaqSection } from "@/components/process/ProcessFaqSection";
 import { PortfolioSection } from "@/components/portfolio/PortfolioSection";
 import { JerseyShowcase } from "@/components/jersey/JerseyShowcase";
@@ -98,9 +97,6 @@ export default function Home() {
 
       {/* 03. Specialized Capabilities (What I Do) */}
       <ServicesSection />
-
-      {/* 03A. Cinematic scrollytelling and interaction system */}
-      <MotionStudioSection />
 
       {/* 03B. Working Process, Engagement Options & FAQs */}
       <ProcessFaqSection />

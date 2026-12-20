@@ -3,7 +3,7 @@
 import React, { useEffect, useRef, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { portfolioProjects, Project } from "@/data/portfolioData";
-import { ArrowUpRight, Sparkles, Filter, Eye } from "lucide-react";
+import { ArrowUpRight, Eye, Search, X } from "lucide-react";
 import { CaseStudyModal } from "./CaseStudyModal";
 import { optimizeImageUrl } from "@/lib/imageOptimization";
 
@@ -48,10 +48,18 @@ function PortfolioImage({ project }: { project: Project }) {
 export function PortfolioSection() {
   const [selectedCategory, setSelectedCategory] = useState<string>("ALL");
   const [activeModalProject, setActiveModalProject] = useState<Project | null>(null);
+  const [searchOpen, setSearchOpen] = useState(false);
+  const [query, setQuery] = useState("");
 
-  const filteredProjects = selectedCategory === "ALL"
-    ? portfolioProjects
-    : portfolioProjects.filter((p) => p.category === selectedCategory);
+  const normalizedQuery = query.trim().toLocaleLowerCase();
+  const filteredProjects = portfolioProjects.filter((project) => {
+    if (selectedCategory !== "ALL" && project.category !== selectedCategory) return false;
+    if (!normalizedQuery) return true;
+    return [project.title, project.tagline, project.category, ...project.services]
+      .join(" ")
+      .toLocaleLowerCase()
+      .includes(normalizedQuery);
+  });
 
   return (
     <section id="work" className="fx-animated-section fx-pulse-glow fx-streak relative w-full py-28 px-4 sm:px-6 lg:px-12 bg-[#08080a] border-t border-white/5 overflow-hidden">
@@ -73,10 +81,26 @@ export function PortfolioSection() {
             </h2>
           </div>
 
-          <p className="font-sans text-sm text-zinc-400 max-w-md">
-            Click any project to inspect the in-depth case study, challenge analysis, creative strategy, and physical print prepress specs.
-          </p>
+          <div className="flex max-w-md flex-col items-start gap-4">
+            <p className="font-sans text-sm text-zinc-400">
+              Click any project to inspect the in-depth case study, challenge analysis, creative strategy, and physical print prepress specs.
+            </p>
+            <button type="button" onClick={() => { setSearchOpen(!searchOpen); if (searchOpen) setQuery(""); }} aria-expanded={searchOpen} aria-controls="portfolio-search" className="site-press-button inline-flex items-center gap-2 rounded-full border border-red-500/35 bg-red-950/20 px-4 py-2.5 font-mono text-xs font-bold uppercase tracking-wider text-red-100 hover:bg-red-900/35 focus-visible:outline focus-visible:outline-2 focus-visible:outline-red-400">
+              {searchOpen ? <X className="h-4 w-4" /> : <Search className="h-4 w-4" />}
+              {searchOpen ? "CLOSE SEARCH" : "SEARCH WORK"}
+            </button>
+          </div>
         </div>
+
+        <AnimatePresence initial={false}>
+          {searchOpen && <motion.div id="portfolio-search" initial={{ height: 0, opacity: 0 }} animate={{ height: "auto", opacity: 1 }} exit={{ height: 0, opacity: 0 }} transition={{ duration: .25 }} className="overflow-hidden">
+            <div className="mb-7 flex items-center gap-3 rounded-2xl border border-red-500/30 bg-black/45 px-4 py-3 shadow-[inset_0_1px_0_rgba(255,255,255,.1)] backdrop-blur-md">
+              <Search className="h-5 w-5 shrink-0 text-red-400" aria-hidden="true" />
+              <input type="search" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search projects, services or categories" aria-label="Search portfolio projects" className="min-w-0 w-full bg-transparent text-sm text-white outline-none placeholder:text-zinc-500" />
+              <span role="status" className="shrink-0 font-mono text-[10px] text-zinc-400">{filteredProjects.length} FOUND</span>
+            </div>
+          </motion.div>}
+        </AnimatePresence>
 
           <p className="mt-5 max-w-3xl rounded-2xl border border-red-500/20 bg-red-950/15 px-5 py-4 text-xs leading-6 text-zinc-300 sm:text-sm">
             Portfolio note: these pages are creative showcases and concept studies. They are not presented as commissioned client projects, endorsements or verified campaign results.
@@ -212,6 +236,7 @@ export function PortfolioSection() {
             ))}
           </AnimatePresence>
         </motion.div>
+        {filteredProjects.length === 0 && <div className="rounded-2xl border border-white/10 bg-white/[.03] p-8 text-center text-sm text-zinc-300" role="status">No projects match this search. Try another term or select ALL.</div>}
       </div>
 
       {/* Full Screen Interactive Case Study Modal */}
