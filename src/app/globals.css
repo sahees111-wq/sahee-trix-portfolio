@@ -34,16 +34,19 @@
 .hero-brand-tickers { position: relative; z-index: 10; width: 100vw; margin-top: 2.5rem; overflow: hidden; }
 .hero-brand-ticker { overflow: hidden; border-block: 1px solid rgba(255,255,255,.14); background: linear-gradient(100deg,rgba(78,5,16,.62),rgba(18,7,10,.8)); }
 .hero-brand-ticker-second { border-top: 0; background: linear-gradient(100deg,rgba(140,8,26,.5),rgba(25,6,11,.82)); }
-.hero-brand-track { display: flex; width: max-content; will-change: transform; animation: hero-brand-loop 32s linear infinite; }
+.hero-brand-track { display: flex; width: max-content; will-change: transform; animation: hero-brand-loop 26s linear infinite; }
 .hero-brand-right { animation-direction: reverse; }
 .hero-brand-group { display: flex; flex: none; }
 .hero-brand-group span { display: inline-flex; align-items: center; gap: .32em; flex: none; padding: .72em 0 .72em 1.8em; color: #fff; white-space: nowrap; font-family: var(--font-syne), sans-serif; font-size: clamp(1.1rem,2.2vw,2.4rem); line-height: 1; font-weight: 800; letter-spacing: -.035em; }
 .hero-brand-group em { color: #ff5365; font-style: normal; }
 .hero-brand-group b { color: #ff5365; font-size: .55em; padding-left: 1.8em; }
 @keyframes hero-brand-loop { from { transform: translateX(0); } to { transform: translateX(-50%); } }
-@media (prefers-reduced-motion: reduce) { .hero-brand-track { animation: none; } }
-.hero-ticker-toggle { display: block; margin: .6rem auto 0; padding: .55rem 1rem; border: 1px solid rgba(255,100,110,.55); border-radius: 999px; color: white; background: #240b10; font-size: .75rem; }
-@media (prefers-reduced-motion: reduce) { .hero-brand-motion-enabled .hero-brand-track { animation: none !important; } }
+/* The two requested hero lines play automatically even when device-level reduced
+   motion is enabled; the rest of the site still follows that preference. */
+@media (prefers-reduced-motion: reduce) {
+  .hero-brand-track { animation: hero-brand-loop 26s linear infinite !important; }
+  .hero-brand-right { animation-direction: reverse !important; }
+}
 
 /* Fine burgundy texture and glass surfaces throughout the portfolio. */
 body {
