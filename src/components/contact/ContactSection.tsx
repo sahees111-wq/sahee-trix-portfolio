@@ -400,7 +400,7 @@ export function ContactSection() {
               <div className="flex flex-col sm:flex-row items-center gap-4 pt-2">
                 <button
                   type="submit"
-                  className="contact-submit-button w-full sm:w-auto flex-1 inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-gradient-to-r from-[#00e5ff] to-[#8b5cf6] text-[#08080a] font-mono font-bold text-xs uppercase tracking-wider shadow-[0_0_30px_rgba(0,229,255,0.4)] hover:shadow-[0_0_40px_rgba(0,229,255,0.6)] hover:scale-[1.02] active:scale-98 transition-all"
+                  className="contact-submit-button site-press-button w-full sm:w-auto flex-1 inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-gradient-to-r from-[#00e5ff] to-[#8b5cf6] text-[#08080a] font-mono font-bold text-xs uppercase tracking-wider shadow-[0_0_30px_rgba(0,229,255,0.4)] hover:shadow-[0_0_40px_rgba(0,229,255,0.6)] hover:scale-[1.02] active:scale-98 transition-all"
                 >
                   <Send className="w-4 h-4" />
                   <span>START A PROJECT → SUBMIT ON WHATSAPP</span>
@@ -409,7 +409,7 @@ export function ContactSection() {
                 <button
                   type="button"
                   onClick={handleCopyInquiry}
-                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-4 rounded-full border border-white/15 bg-white/5 hover:bg-white/10 text-zinc-300 font-mono text-xs uppercase tracking-wider transition-colors"
+                  className="site-press-button w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-4 rounded-full border border-white/15 bg-white/5 hover:bg-white/10 text-zinc-300 font-mono text-xs uppercase tracking-wider transition-colors"
                 >
                   {copied ? (
                     <>

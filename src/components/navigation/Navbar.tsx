@@ -167,8 +167,9 @@ export function Navbar() {
             {/* Mobile Hamburger Toggle */}
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="md:hidden p-2 rounded-xl bg-white/5 border border-white/10 text-zinc-300 hover:text-white"
+              className="site-menu-trigger md:hidden p-2 rounded-xl bg-white/5 border border-white/10 text-zinc-300 hover:text-white"
               aria-label="Toggle menu"
+              aria-expanded={mobileMenuOpen}
             >
               {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
             </button>
@@ -184,7 +185,7 @@ export function Navbar() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
             transition={{ duration: 0.3 }}
-            className="fixed inset-x-4 top-20 z-40 p-6 rounded-3xl bg-[#0c0c10]/95 backdrop-blur-2xl border border-red-500/20 shadow-2xl md:hidden flex flex-col gap-5"
+            className="site-origin-menu fixed inset-x-4 top-20 z-40 p-6 rounded-3xl bg-[#0c0c10]/95 backdrop-blur-2xl border border-red-500/20 shadow-2xl md:hidden flex flex-col gap-5"
           >
             <div className="space-y-3 font-display font-bold text-lg text-white">
               {siteConfig.navLinks.map((link) => (

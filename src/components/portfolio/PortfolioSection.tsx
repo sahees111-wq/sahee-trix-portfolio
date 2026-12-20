@@ -63,7 +63,7 @@ export function PortfolioSection() {
               <button
                 key={cat}
                 onClick={() => setSelectedCategory(cat)}
-                className={`relative px-4 py-2 rounded-full font-mono text-xs uppercase tracking-wider whitespace-nowrap transition-all duration-300 ${
+                className={`site-filter-pill relative px-4 py-2 rounded-full font-mono text-xs uppercase tracking-wider whitespace-nowrap transition-all duration-300 ${
                   isActive
                     ? "text-[#08080a] font-bold"
                     : "text-zinc-400 hover:text-white bg-white/[0.03] hover:bg-white/[0.08] border border-white/5"
@@ -96,10 +96,10 @@ export function PortfolioSection() {
                 transition={{ duration: 0.45, delay: idx * 0.05 }}
                 onClick={() => setActiveModalProject(project)}
                 
-                className="portfolio-card group relative w-[86vw] sm:w-[70vw] md:w-auto min-w-[86vw] sm:min-w-[70vw] md:min-w-0 snap-start rounded-3xl overflow-hidden glass-panel border border-white/10 cursor-pointer flex flex-col justify-between"
+                className="portfolio-card site-velocity-card group relative w-[86vw] sm:w-[70vw] md:w-auto min-w-[86vw] sm:min-w-[70vw] md:min-w-0 snap-start rounded-3xl overflow-hidden glass-panel border border-white/10 cursor-pointer flex flex-col justify-between"
               >
                 {/* Image Container with Zoom */}
-                <div className="relative w-full aspect-[16/10] overflow-hidden bg-zinc-900">
+                <div className="site-image-reveal relative w-full aspect-[16/10] overflow-hidden bg-zinc-900">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src={optimizeImageUrl(project.heroImage, 1600)}
