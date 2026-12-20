@@ -13,6 +13,7 @@ import { HeroSection } from "@/components/hero/HeroSection";
 import { AboutSection } from "@/components/about/AboutSection";
 import { ServicesSection } from "@/components/services/ServicesSection";
 import { MotionStudioSection } from "@/components/motion/MotionStudioSection";
+import { InteractionLab } from "@/components/motion/InteractionLab";
 import { ProcessFaqSection } from "@/components/process/ProcessFaqSection";
 import { PortfolioSection } from "@/components/portfolio/PortfolioSection";
 import { JerseyShowcase } from "@/components/jersey/JerseyShowcase";
@@ -101,6 +102,7 @@ export default function Home() {
 
       {/* 03A. Cinematic scrollytelling and interaction system */}
       <MotionStudioSection />
+      <InteractionLab />
 
       {/* 03B. Working Process, Engagement Options & FAQs */}
       <ProcessFaqSection />
