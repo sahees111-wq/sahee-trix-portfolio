@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, type CSSProperties } from "react";
+import { useEffect, useRef, useState, type CSSProperties } from "react";
 
 const orbitSystems = [
   [4, 12, 150, -22, 19], [24, 7, 105, 27, 26], [48, 13, 130, -14, 22],
@@ -11,6 +11,7 @@ const orbitSystems = [
 
 export function HeroGlassElements() {
   const ref = useRef<HTMLDivElement>(null);
+  const [playing, setPlaying] = useState(true);
 
   useEffect(() => {
     const el = ref.current;
@@ -39,7 +40,8 @@ export function HeroGlassElements() {
     };
   }, []);
 
-  return <div ref={ref} className="hero-glass-field" aria-hidden="true">
+  return <>
+  <div ref={ref} className={`hero-glass-field ${playing ? "" : "hero-motion-paused"}`} aria-hidden="true">
     <div className="hero-glass-parallax">
       {orbitSystems.map(([x, y, size, tilt, duration], index) => <div key={index} className="hero-universe-system" style={{ left: `${x}%`, top: `${y}%`, width: size, transform: `translate(-50%, -50%) rotate(${tilt}deg)` }}>
         <div className="hero-universe-rotor" style={{ "--orbit-duration": `${duration / 2.5}s`, animationDirection: index % 2 ? "reverse" : "normal", animationDelay: `${-index * 1.3}s` } as CSSProperties}><span className="hero-universe-planet" /><span className="hero-universe-moon" /></div>
@@ -51,5 +53,9 @@ export function HeroGlassElements() {
       <div className="hero-glass-cube hero-glass-cube-right"><i /></div>
       <div className="hero-glass-orbit" />
     </div>
-  </div>;
+  </div>
+  <button type="button" className="hero-motion-toggle" aria-pressed={playing} onClick={() => setPlaying(value => !value)}>
+    {playing ? "Pause universe motion" : "Play universe motion"}
+  </button>
+  </>;
 }
