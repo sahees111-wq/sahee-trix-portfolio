@@ -12,21 +12,6 @@ export interface ExperienceItem {
 
 export const experienceData: ExperienceItem[] = [
   {
-    id: "d-fashions-design-print-production",
-    role: "Senior Graphic Designer & Printing Manager",
-    company: "D Fashions",
-    location: "Sri Lanka",
-    period: "Current / Recent Role",
-    type: "Production Management",
-    description: "Working with D Fashions, a clothing brand, across graphic design and apparel print production, connecting creative artwork with digital printing and garment production.",
-    highlights: [
-      "Designing visual artwork for apparel and print applications.",
-      "Coordinating digital print and production workflows, including sublimation-related work.",
-      "Preparing production artwork and supporting the handoff from design to print.",
-    ],
-    skills: ["Graphic Design", "Digital Printing", "Sublimation", "Print Production", "Prepress"],
-  },
-  {
     id: "saheetrix-independent-creative",
     role: "Independent Graphic Designer & Web Developer",
     company: "SAHEETRIX",
@@ -40,6 +25,21 @@ export const experienceData: ExperienceItem[] = [
       "Combining design, social content and practical marketing support in project-based work.",
     ],
     skills: ["Brand Design", "Graphic Design", "Web Development", "Social Media", "Marketing"],
+  },
+  {
+    id: "d-fashions-design-print-production",
+    role: "Senior Graphic Designer & Printing Manager",
+    company: "D Fashions",
+    location: "Sri Lanka",
+    period: "Current / Recent Role",
+    type: "Production Management",
+    description: "Working with D Fashions, a clothing brand, across graphic design and apparel print production, connecting creative artwork with digital printing and garment production.",
+    highlights: [
+      "Designing visual artwork for apparel and print applications.",
+      "Coordinating digital print and production workflows, including sublimation-related work.",
+      "Preparing production artwork and supporting the handoff from design to print.",
+    ],
+    skills: ["Graphic Design", "Digital Printing", "Sublimation", "Print Production", "Prepress"],
   },
   {
     id: "pandora-garments-design-automation",
