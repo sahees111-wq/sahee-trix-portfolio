@@ -4,7 +4,7 @@ export interface ExperienceItem {
   company: string;
   location: string;
   period: string;
-  type: "Full-Time" | "Freelance / Contract" | "Production Management";
+  type: "Professional Role" | "Full-Time" | "Freelance / Contract" | "Production Management";
   description: string;
   highlights: string[];
   skills: string[];
@@ -40,6 +40,21 @@ export const experienceData: ExperienceItem[] = [
       "Combining design, social content and practical marketing support in project-based work.",
     ],
     skills: ["Brand Design", "Graphic Design", "Web Development", "Social Media", "Marketing"],
+  },
+  {
+    id: "pandora-garments-design-automation",
+    role: "Graphic Designer & Automation Specialist",
+    company: "Pandora Garments",
+    location: "Mannar, Sri Lanka",
+    period: "2024 – Present",
+    type: "Professional Role",
+    description: "Apparel design and production work spanning vector pattern tracing, structural grading, sublimation artwork and workflow automation.",
+    highlights: [
+      "Created vector pattern traces, structural grading and complex sublimation layouts for high-volume apparel production.",
+      "Wrote customized automation scripts to speed up asset layouts and reduce manual production steps.",
+      "Designed precise sticker-cutting layouts and physical print media for manufacturing.",
+    ],
+    skills: ["Vector Pattern Tracing", "Structural Grading", "Sublimation", "Automation Scripts", "Sticker Cutting"],
   },
 ];
 

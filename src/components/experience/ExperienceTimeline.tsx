@@ -28,7 +28,7 @@ export function ExperienceTimeline() {
           </div>
 
           <p className="font-sans text-sm text-zinc-400 max-w-md">
-            Over 3 years of experience connecting graphic design, digital printing and apparel production, alongside independent creative work.
+            Experience across graphic design, digital printing, apparel production and automation, alongside independent creative work.
           </p>
         </div>
 
