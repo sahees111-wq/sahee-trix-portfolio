@@ -52,7 +52,7 @@ export function ExperienceTimeline() {
               <div className="p-6 sm:p-8 rounded-3xl glass-panel glass-panel-hover border border-white/10 space-y-4">
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
                   <div className="space-y-1">
-                    <span className="font-mono text-xs px-2.5 py-0.5 rounded-full bg-[#00e5ff]/10 text-[#00e5ff] font-bold border border-[#00e5ff]/20">
+                    <span className="font-mono text-xs px-2.5 py-0.5 rounded-full bg-[#e50914] text-white font-bold border border-white/25">
                       {item.type}
                     </span>
                     <h3 className="font-display font-bold text-xl sm:text-2xl text-white">
