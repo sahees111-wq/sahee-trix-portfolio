@@ -103,7 +103,7 @@ export function HeroSection() {
               className="saheetrix-logo-image h-5 w-5 shrink-0"
             />
             <span className="font-mono text-[9px] sm:text-xs tracking-[0.12em] sm:tracking-[0.2em] leading-snug text-center uppercase text-red-100 font-bold">
-              DESIGN • DEVELOPMENT • DIGITAL EXPERIENCES
+              DESIGN • DEVELOPMENT • PRINT MAKING
             </span>
           </motion.div>
 
@@ -190,7 +190,7 @@ export function HeroSection() {
             className="border-t-2 border-red-500/60 px-2 pt-5 pb-2 bg-gradient-to-b from-red-950/20 to-transparent rounded-b-2xl"
           >
             <p className="font-display font-extrabold text-lg sm:text-xl lg:text-2xl text-white tracking-tight leading-snug">
-              CREATIVE <span className="text-red-500">DESIGN &amp; DEVELOPMENT</span> FOR{" "}
+              CREATIVE <span className="text-red-500">DESIGN, DEVELOPMENT &amp; PRINT</span> FOR{" "}
               <span className="bg-gradient-to-r from-white via-zinc-200 to-zinc-400 bg-clip-text text-transparent">
                 WORLDWIDE BRANDS.
               </span>
