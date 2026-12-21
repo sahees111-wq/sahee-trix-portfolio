@@ -43,7 +43,7 @@ export const experienceData: ExperienceItem[] = [
   },
   {
     id: "pandora-garments-design-automation",
-    role: "Graphic Designer & Automation Specialist",
+    role: "Graphic Designer & Printing Manager",
     company: "Pandora Garments",
     location: "Mannar, Sri Lanka",
     period: "2024 – Present",
