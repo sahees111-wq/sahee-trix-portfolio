@@ -12,13 +12,13 @@ export interface ExperienceItem {
 
 export const experienceData: ExperienceItem[] = [
   {
-    id: "d-fashion-design-print-production",
+    id: "d-fashions-design-print-production",
     role: "Senior Graphic Designer & Printing Manager",
-    company: "D_Fashion Shop",
+    company: "D Fashions",
     location: "Sri Lanka",
     period: "Current / Recent Role",
     type: "Production Management",
-    description: "Working across graphic design and print production for apparel, connecting creative artwork with the practical requirements of digital printing and garment production.",
+    description: "Working with D Fashions, a clothing brand, across graphic design and apparel print production, connecting creative artwork with digital printing and garment production.",
     highlights: [
       "Designing visual artwork for apparel and print applications.",
       "Coordinating digital print and production workflows, including sublimation-related work.",
